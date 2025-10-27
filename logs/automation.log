@@ -1,0 +1,856 @@
+10/23/2025 05:08:59 PM: DEBUG: Skipping Selenium Manager; path to chrome driver specified in Service class: C:\driver\chromedriver-win64\chromedriver.exe
+10/23/2025 05:08:59 PM: DEBUG: Started executable: `C:\driver\chromedriver-win64\chromedriver.exe` in a child process with pid: 636 using 0 to output -3
+10/23/2025 05:08:59 PM: DEBUG: POST http://localhost:52839/session {'capabilities': {'firstMatch': [{}], 'alwaysMatch': {'browserName': 'chrome', 'pageLoadStrategy': <PageLoadStrategy.normal: 'normal'>, 'goog:chromeOptions': {'extensions': [], 'args': []}}}}
+10/23/2025 05:08:59 PM: DEBUG: Starting new HTTP connection (1): localhost:52839
+10/23/2025 05:09:01 PM: DEBUG: http://localhost:52839 "POST /session HTTP/1.1" 200 0
+10/23/2025 05:09:01 PM: DEBUG: Remote response: status=200 | data={"value":{"capabilities":{"acceptInsecureCerts":false,"browserName":"chrome","browserVersion":"141.0.7390.67","chrome":{"chromedriverVersion":"141.0.7390.65 (b2ec783d2b51a396804a4e3e33f6586be09a4e2d-refs/branch-heads/7390@{#2172})","userDataDir":"C:\\Users\\Asus\\AppData\\Local\\Temp\\scoped_dir636_1073604083"},"fedcm:accounts":true,"goog:chromeOptions":{"debuggerAddress":"localhost:52842"},"networkConnectionEnabled":false,"pageLoadStrategy":"normal","platformName":"windows","proxy":{},"setWindowRect":true,"strictFileInteractability":false,"timeouts":{"implicit":0,"pageLoad":300000,"script":30000},"unhandledPromptBehavior":"dismiss and notify","webauthn:extension:credBlob":true,"webauthn:extension:largeBlob":true,"webauthn:extension:minPinLength":true,"webauthn:extension:prf":true,"webauthn:virtualAuthenticators":true},"sessionId":"e70897577562009712d3123c60ecb75e"}} | headers=HTTPHeaderDict({'Content-Length': '879', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:09:01 PM: DEBUG: Finished Request
+10/23/2025 05:09:01 PM: DEBUG: POST http://localhost:52839/session/e70897577562009712d3123c60ecb75e/url {'url': 'https://tutorialsninja.com/demo/'}
+10/23/2025 05:09:03 PM: DEBUG: http://localhost:52839 "POST /session/e70897577562009712d3123c60ecb75e/url HTTP/1.1" 200 0
+10/23/2025 05:09:03 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:09:03 PM: DEBUG: Finished Request
+10/23/2025 05:09:03 PM: DEBUG: POST http://localhost:52839/session/e70897577562009712d3123c60ecb75e/window/maximize {}
+10/23/2025 05:09:03 PM: DEBUG: http://localhost:52839 "POST /session/e70897577562009712d3123c60ecb75e/window/maximize HTTP/1.1" 200 0
+10/23/2025 05:09:03 PM: DEBUG: Remote response: status=200 | data={"value":{"height":928,"width":1552,"x":-8,"y":-8}} | headers=HTTPHeaderDict({'Content-Length': '51', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:09:03 PM: DEBUG: Finished Request
+10/23/2025 05:09:03 PM: DEBUG: POST http://localhost:52839/session/e70897577562009712d3123c60ecb75e/timeouts {'implicit': 10000}
+10/23/2025 05:09:03 PM: DEBUG: http://localhost:52839 "POST /session/e70897577562009712d3123c60ecb75e/timeouts HTTP/1.1" 200 0
+10/23/2025 05:09:03 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:09:03 PM: DEBUG: Finished Request
+10/23/2025 05:09:03 PM: DEBUG: POST http://localhost:52839/session/e70897577562009712d3123c60ecb75e/element {'using': 'xpath', 'value': "//span[text() ='My Account']"}
+10/23/2025 05:09:03 PM: DEBUG: http://localhost:52839 "POST /session/e70897577562009712d3123c60ecb75e/element HTTP/1.1" 200 0
+10/23/2025 05:09:03 PM: DEBUG: Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.DF146580DACF21F6C99F9DCCE2B8ACF2.d.443D1F5EB42E8414DE34208D5666CE51.e.5"}} | headers=HTTPHeaderDict({'Content-Length': '125', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:09:03 PM: DEBUG: Finished Request
+10/23/2025 05:09:03 PM: DEBUG: POST http://localhost:52839/session/e70897577562009712d3123c60ecb75e/element/f.DF146580DACF21F6C99F9DCCE2B8ACF2.d.443D1F5EB42E8414DE34208D5666CE51.e.5/click {}
+10/23/2025 05:09:03 PM: DEBUG: http://localhost:52839 "POST /session/e70897577562009712d3123c60ecb75e/element/f.DF146580DACF21F6C99F9DCCE2B8ACF2.d.443D1F5EB42E8414DE34208D5666CE51.e.5/click HTTP/1.1" 200 0
+10/23/2025 05:09:03 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:09:03 PM: DEBUG: Finished Request
+10/23/2025 05:09:03 PM: DEBUG: POST http://localhost:52839/session/e70897577562009712d3123c60ecb75e/element {'using': 'xpath', 'value': "//a[text() ='Register']"}
+10/23/2025 05:09:03 PM: DEBUG: http://localhost:52839 "POST /session/e70897577562009712d3123c60ecb75e/element HTTP/1.1" 200 0
+10/23/2025 05:09:03 PM: DEBUG: Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.DF146580DACF21F6C99F9DCCE2B8ACF2.d.443D1F5EB42E8414DE34208D5666CE51.e.54"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:09:03 PM: DEBUG: Finished Request
+10/23/2025 05:09:03 PM: DEBUG: POST http://localhost:52839/session/e70897577562009712d3123c60ecb75e/element/f.DF146580DACF21F6C99F9DCCE2B8ACF2.d.443D1F5EB42E8414DE34208D5666CE51.e.54/click {}
+10/23/2025 05:09:03 PM: DEBUG: http://localhost:52839 "POST /session/e70897577562009712d3123c60ecb75e/element/f.DF146580DACF21F6C99F9DCCE2B8ACF2.d.443D1F5EB42E8414DE34208D5666CE51.e.54/click HTTP/1.1" 200 0
+10/23/2025 05:09:03 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:09:03 PM: DEBUG: Finished Request
+10/23/2025 05:09:03 PM: DEBUG: POST http://localhost:52839/session/e70897577562009712d3123c60ecb75e/element {'using': 'xpath', 'value': "//input[@name='firstname']"}
+10/23/2025 05:09:03 PM: DEBUG: http://localhost:52839 "POST /session/e70897577562009712d3123c60ecb75e/element HTTP/1.1" 200 0
+10/23/2025 05:09:03 PM: DEBUG: Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.DF146580DACF21F6C99F9DCCE2B8ACF2.d.D5038C3B3AADC18F657E14A49071D639.e.65"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:09:03 PM: DEBUG: Finished Request
+10/23/2025 05:09:03 PM: DEBUG: POST http://localhost:52839/session/e70897577562009712d3123c60ecb75e/element/f.DF146580DACF21F6C99F9DCCE2B8ACF2.d.D5038C3B3AADC18F657E14A49071D639.e.65/clear {}
+10/23/2025 05:09:03 PM: DEBUG: http://localhost:52839 "POST /session/e70897577562009712d3123c60ecb75e/element/f.DF146580DACF21F6C99F9DCCE2B8ACF2.d.D5038C3B3AADC18F657E14A49071D639.e.65/clear HTTP/1.1" 200 0
+10/23/2025 05:09:03 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:09:03 PM: DEBUG: Finished Request
+10/23/2025 05:09:03 PM: DEBUG: POST http://localhost:52839/session/e70897577562009712d3123c60ecb75e/element/f.DF146580DACF21F6C99F9DCCE2B8ACF2.d.D5038C3B3AADC18F657E14A49071D639.e.65/value {'text': 'John', 'value': ['J', 'o', 'h', 'n']}
+10/23/2025 05:09:04 PM: DEBUG: http://localhost:52839 "POST /session/e70897577562009712d3123c60ecb75e/element/f.DF146580DACF21F6C99F9DCCE2B8ACF2.d.D5038C3B3AADC18F657E14A49071D639.e.65/value HTTP/1.1" 200 0
+10/23/2025 05:09:04 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:09:04 PM: DEBUG: Finished Request
+10/23/2025 05:09:04 PM: DEBUG: POST http://localhost:52839/session/e70897577562009712d3123c60ecb75e/element {'using': 'xpath', 'value': "//input[@name='lastname']"}
+10/23/2025 05:09:04 PM: DEBUG: http://localhost:52839 "POST /session/e70897577562009712d3123c60ecb75e/element HTTP/1.1" 200 0
+10/23/2025 05:09:04 PM: DEBUG: Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.DF146580DACF21F6C99F9DCCE2B8ACF2.d.D5038C3B3AADC18F657E14A49071D639.e.66"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:09:04 PM: DEBUG: Finished Request
+10/23/2025 05:09:04 PM: DEBUG: POST http://localhost:52839/session/e70897577562009712d3123c60ecb75e/element/f.DF146580DACF21F6C99F9DCCE2B8ACF2.d.D5038C3B3AADC18F657E14A49071D639.e.66/clear {}
+10/23/2025 05:09:04 PM: DEBUG: http://localhost:52839 "POST /session/e70897577562009712d3123c60ecb75e/element/f.DF146580DACF21F6C99F9DCCE2B8ACF2.d.D5038C3B3AADC18F657E14A49071D639.e.66/clear HTTP/1.1" 200 0
+10/23/2025 05:09:04 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:09:04 PM: DEBUG: Finished Request
+10/23/2025 05:09:04 PM: DEBUG: POST http://localhost:52839/session/e70897577562009712d3123c60ecb75e/element/f.DF146580DACF21F6C99F9DCCE2B8ACF2.d.D5038C3B3AADC18F657E14A49071D639.e.66/value {'text': 'Doe', 'value': ['D', 'o', 'e']}
+10/23/2025 05:09:04 PM: DEBUG: http://localhost:52839 "POST /session/e70897577562009712d3123c60ecb75e/element/f.DF146580DACF21F6C99F9DCCE2B8ACF2.d.D5038C3B3AADC18F657E14A49071D639.e.66/value HTTP/1.1" 200 0
+10/23/2025 05:09:04 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:09:04 PM: DEBUG: Finished Request
+10/23/2025 05:09:04 PM: DEBUG: POST http://localhost:52839/session/e70897577562009712d3123c60ecb75e/element {'using': 'xpath', 'value': "//input[@name='email']"}
+10/23/2025 05:09:04 PM: DEBUG: http://localhost:52839 "POST /session/e70897577562009712d3123c60ecb75e/element HTTP/1.1" 200 0
+10/23/2025 05:09:04 PM: DEBUG: Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.DF146580DACF21F6C99F9DCCE2B8ACF2.d.D5038C3B3AADC18F657E14A49071D639.e.67"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:09:04 PM: DEBUG: Finished Request
+10/23/2025 05:09:04 PM: DEBUG: POST http://localhost:52839/session/e70897577562009712d3123c60ecb75e/element/f.DF146580DACF21F6C99F9DCCE2B8ACF2.d.D5038C3B3AADC18F657E14A49071D639.e.67/clear {}
+10/23/2025 05:09:04 PM: DEBUG: http://localhost:52839 "POST /session/e70897577562009712d3123c60ecb75e/element/f.DF146580DACF21F6C99F9DCCE2B8ACF2.d.D5038C3B3AADC18F657E14A49071D639.e.67/clear HTTP/1.1" 200 0
+10/23/2025 05:09:04 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:09:04 PM: DEBUG: Finished Request
+10/23/2025 05:09:04 PM: DEBUG: POST http://localhost:52839/session/e70897577562009712d3123c60ecb75e/element/f.DF146580DACF21F6C99F9DCCE2B8ACF2.d.D5038C3B3AADC18F657E14A49071D639.e.67/value {'text': 'klxeo@gmail.com', 'value': ['k', 'l', 'x', 'e', 'o', '@', 'g', 'm', 'a', 'i', 'l', '.', 'c', 'o', 'm']}
+10/23/2025 05:09:04 PM: DEBUG: http://localhost:52839 "POST /session/e70897577562009712d3123c60ecb75e/element/f.DF146580DACF21F6C99F9DCCE2B8ACF2.d.D5038C3B3AADC18F657E14A49071D639.e.67/value HTTP/1.1" 200 0
+10/23/2025 05:09:04 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:09:04 PM: DEBUG: Finished Request
+10/23/2025 05:09:04 PM: DEBUG: POST http://localhost:52839/session/e70897577562009712d3123c60ecb75e/element {'using': 'xpath', 'value': "//input[@name='telephone']"}
+10/23/2025 05:09:04 PM: DEBUG: http://localhost:52839 "POST /session/e70897577562009712d3123c60ecb75e/element HTTP/1.1" 200 0
+10/23/2025 05:09:04 PM: DEBUG: Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.DF146580DACF21F6C99F9DCCE2B8ACF2.d.D5038C3B3AADC18F657E14A49071D639.e.68"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:09:04 PM: DEBUG: Finished Request
+10/23/2025 05:09:04 PM: DEBUG: POST http://localhost:52839/session/e70897577562009712d3123c60ecb75e/element/f.DF146580DACF21F6C99F9DCCE2B8ACF2.d.D5038C3B3AADC18F657E14A49071D639.e.68/clear {}
+10/23/2025 05:09:04 PM: DEBUG: http://localhost:52839 "POST /session/e70897577562009712d3123c60ecb75e/element/f.DF146580DACF21F6C99F9DCCE2B8ACF2.d.D5038C3B3AADC18F657E14A49071D639.e.68/clear HTTP/1.1" 200 0
+10/23/2025 05:09:04 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:09:04 PM: DEBUG: Finished Request
+10/23/2025 05:09:04 PM: DEBUG: POST http://localhost:52839/session/e70897577562009712d3123c60ecb75e/element/f.DF146580DACF21F6C99F9DCCE2B8ACF2.d.D5038C3B3AADC18F657E14A49071D639.e.68/value {'text': '12133344', 'value': ['1', '2', '1', '3', '3', '3', '4', '4']}
+10/23/2025 05:09:04 PM: DEBUG: http://localhost:52839 "POST /session/e70897577562009712d3123c60ecb75e/element/f.DF146580DACF21F6C99F9DCCE2B8ACF2.d.D5038C3B3AADC18F657E14A49071D639.e.68/value HTTP/1.1" 200 0
+10/23/2025 05:09:04 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:09:04 PM: DEBUG: Finished Request
+10/23/2025 05:09:04 PM: DEBUG: POST http://localhost:52839/session/e70897577562009712d3123c60ecb75e/element {'using': 'xpath', 'value': "//input[@name='password']"}
+10/23/2025 05:09:04 PM: DEBUG: http://localhost:52839 "POST /session/e70897577562009712d3123c60ecb75e/element HTTP/1.1" 200 0
+10/23/2025 05:09:04 PM: DEBUG: Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.DF146580DACF21F6C99F9DCCE2B8ACF2.d.D5038C3B3AADC18F657E14A49071D639.e.69"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:09:04 PM: DEBUG: Finished Request
+10/23/2025 05:09:04 PM: DEBUG: POST http://localhost:52839/session/e70897577562009712d3123c60ecb75e/element/f.DF146580DACF21F6C99F9DCCE2B8ACF2.d.D5038C3B3AADC18F657E14A49071D639.e.69/clear {}
+10/23/2025 05:09:04 PM: DEBUG: http://localhost:52839 "POST /session/e70897577562009712d3123c60ecb75e/element/f.DF146580DACF21F6C99F9DCCE2B8ACF2.d.D5038C3B3AADC18F657E14A49071D639.e.69/clear HTTP/1.1" 200 0
+10/23/2025 05:09:04 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:09:04 PM: DEBUG: Finished Request
+10/23/2025 05:09:04 PM: DEBUG: POST http://localhost:52839/session/e70897577562009712d3123c60ecb75e/element/f.DF146580DACF21F6C99F9DCCE2B8ACF2.d.D5038C3B3AADC18F657E14A49071D639.e.69/value {'text': '12345', 'value': ['1', '2', '3', '4', '5']}
+10/23/2025 05:09:04 PM: DEBUG: http://localhost:52839 "POST /session/e70897577562009712d3123c60ecb75e/element/f.DF146580DACF21F6C99F9DCCE2B8ACF2.d.D5038C3B3AADC18F657E14A49071D639.e.69/value HTTP/1.1" 200 0
+10/23/2025 05:09:04 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:09:04 PM: DEBUG: Finished Request
+10/23/2025 05:09:04 PM: DEBUG: POST http://localhost:52839/session/e70897577562009712d3123c60ecb75e/element {'using': 'xpath', 'value': "//input[@name='confirm']"}
+10/23/2025 05:09:04 PM: DEBUG: http://localhost:52839 "POST /session/e70897577562009712d3123c60ecb75e/element HTTP/1.1" 200 0
+10/23/2025 05:09:04 PM: DEBUG: Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.DF146580DACF21F6C99F9DCCE2B8ACF2.d.D5038C3B3AADC18F657E14A49071D639.e.70"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:09:04 PM: DEBUG: Finished Request
+10/23/2025 05:09:04 PM: DEBUG: POST http://localhost:52839/session/e70897577562009712d3123c60ecb75e/element/f.DF146580DACF21F6C99F9DCCE2B8ACF2.d.D5038C3B3AADC18F657E14A49071D639.e.70/clear {}
+10/23/2025 05:09:04 PM: DEBUG: http://localhost:52839 "POST /session/e70897577562009712d3123c60ecb75e/element/f.DF146580DACF21F6C99F9DCCE2B8ACF2.d.D5038C3B3AADC18F657E14A49071D639.e.70/clear HTTP/1.1" 200 0
+10/23/2025 05:09:04 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:09:04 PM: DEBUG: Finished Request
+10/23/2025 05:09:04 PM: DEBUG: POST http://localhost:52839/session/e70897577562009712d3123c60ecb75e/element/f.DF146580DACF21F6C99F9DCCE2B8ACF2.d.D5038C3B3AADC18F657E14A49071D639.e.70/value {'text': '1234', 'value': ['1', '2', '3', '4']}
+10/23/2025 05:09:04 PM: DEBUG: http://localhost:52839 "POST /session/e70897577562009712d3123c60ecb75e/element/f.DF146580DACF21F6C99F9DCCE2B8ACF2.d.D5038C3B3AADC18F657E14A49071D639.e.70/value HTTP/1.1" 200 0
+10/23/2025 05:09:04 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:09:04 PM: DEBUG: Finished Request
+10/23/2025 05:09:04 PM: DEBUG: POST http://localhost:52839/session/e70897577562009712d3123c60ecb75e/element {'using': 'xpath', 'value': "//label[text()='Yes']"}
+10/23/2025 05:09:04 PM: DEBUG: http://localhost:52839 "POST /session/e70897577562009712d3123c60ecb75e/element HTTP/1.1" 200 0
+10/23/2025 05:09:04 PM: DEBUG: Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.DF146580DACF21F6C99F9DCCE2B8ACF2.d.D5038C3B3AADC18F657E14A49071D639.e.96"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:09:04 PM: DEBUG: Finished Request
+10/23/2025 05:09:04 PM: DEBUG: POST http://localhost:52839/session/e70897577562009712d3123c60ecb75e/element/f.DF146580DACF21F6C99F9DCCE2B8ACF2.d.D5038C3B3AADC18F657E14A49071D639.e.96/click {}
+10/23/2025 05:09:04 PM: DEBUG: http://localhost:52839 "POST /session/e70897577562009712d3123c60ecb75e/element/f.DF146580DACF21F6C99F9DCCE2B8ACF2.d.D5038C3B3AADC18F657E14A49071D639.e.96/click HTTP/1.1" 200 0
+10/23/2025 05:09:04 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:09:04 PM: DEBUG: Finished Request
+10/23/2025 05:09:04 PM: DEBUG: POST http://localhost:52839/session/e70897577562009712d3123c60ecb75e/element {'using': 'xpath', 'value': "//input[@name='agree']"}
+10/23/2025 05:09:04 PM: DEBUG: http://localhost:52839 "POST /session/e70897577562009712d3123c60ecb75e/element HTTP/1.1" 200 0
+10/23/2025 05:09:04 PM: DEBUG: Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.DF146580DACF21F6C99F9DCCE2B8ACF2.d.D5038C3B3AADC18F657E14A49071D639.e.73"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:09:04 PM: DEBUG: Finished Request
+10/23/2025 05:09:04 PM: DEBUG: POST http://localhost:52839/session/e70897577562009712d3123c60ecb75e/element/f.DF146580DACF21F6C99F9DCCE2B8ACF2.d.D5038C3B3AADC18F657E14A49071D639.e.73/click {}
+10/23/2025 05:09:04 PM: DEBUG: http://localhost:52839 "POST /session/e70897577562009712d3123c60ecb75e/element/f.DF146580DACF21F6C99F9DCCE2B8ACF2.d.D5038C3B3AADC18F657E14A49071D639.e.73/click HTTP/1.1" 200 0
+10/23/2025 05:09:04 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:09:04 PM: DEBUG: Finished Request
+10/23/2025 05:09:04 PM: DEBUG: POST http://localhost:52839/session/e70897577562009712d3123c60ecb75e/element {'using': 'xpath', 'value': "//input[@type='submit']"}
+10/23/2025 05:09:04 PM: DEBUG: http://localhost:52839 "POST /session/e70897577562009712d3123c60ecb75e/element HTTP/1.1" 200 0
+10/23/2025 05:09:04 PM: DEBUG: Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.DF146580DACF21F6C99F9DCCE2B8ACF2.d.D5038C3B3AADC18F657E14A49071D639.e.86"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:09:04 PM: DEBUG: Finished Request
+10/23/2025 05:09:04 PM: DEBUG: POST http://localhost:52839/session/e70897577562009712d3123c60ecb75e/element/f.DF146580DACF21F6C99F9DCCE2B8ACF2.d.D5038C3B3AADC18F657E14A49071D639.e.86/click {}
+10/23/2025 05:09:04 PM: DEBUG: http://localhost:52839 "POST /session/e70897577562009712d3123c60ecb75e/element/f.DF146580DACF21F6C99F9DCCE2B8ACF2.d.D5038C3B3AADC18F657E14A49071D639.e.86/click HTTP/1.1" 200 0
+10/23/2025 05:09:04 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:09:04 PM: DEBUG: Finished Request
+10/23/2025 05:09:08 PM: DEBUG: POST http://localhost:52839/session/e70897577562009712d3123c60ecb75e/element {'using': 'xpath', 'value': "//h1[normalize-space()='Your Account Has Been Created!']"}
+10/23/2025 05:09:14 PM: DEBUG: http://localhost:52839 "POST /session/e70897577562009712d3123c60ecb75e/element HTTP/1.1" 404 0
+10/23/2025 05:09:14 PM: DEBUG: Remote response: status=404 | data={"value":{"error":"invalid session id","message":"invalid session id: session deleted as the browser has closed the connection\nfrom disconnected: unable to send message to renderer\n  (Session info: chrome=141.0.7390.67)","stacktrace":"\tGetHandleVerifier [0x0x7ff628e7e995+80021]\n\tGetHandleVerifier [0x0x7ff628e7e9f0+80112]\n\t(No symbol) [0x0x7ff628c0060f]\n\t(No symbol) [0x0x7ff628bec77c]\n\t(No symbol) [0x0x7ff628bec6dc]\n\t(No symbol) [0x0x7ff628beae30]\n\t(No symbol) [0x0x7ff628bebb0b]\n\t(No symbol) [0x0x7ff628c05ce1]\n\t(No symbol) [0x0x7ff628c06817]\n\t(No symbol) [0x0x7ff628c0b26f]\n\t(No symbol) [0x0x7ff628c0b32f]\n\t(No symbol) [0x0x7ff628c58107]\n\t(No symbol) [0x0x7ff628c58b1c]\n\t(No symbol) [0x0x7ff628cac927]\n\t(No symbol) [0x0x7ff628c8126f]\n\t(No symbol) [0x0x7ff628ca968a]\n\t(No symbol) [0x0x7ff628c81003]\n\t(No symbol) [0x0x7ff628c495d1]\n\t(No symbol) [0x0x7ff628c4a3f3]\n\tGetHandleVerifier [0x0x7ff62913dd4d+2960461]\n\tGetHandleVerifier [0x0x7ff62913800a+2936586]\n\tGetHandleVerifier [0x0x7ff629158a47+3070279]\n\tGetHandleVerifier [0x0x7ff628e9847e+185214]\n\tGetHandleVerifier [0x0x7ff628e9fecf+216527]\n\tGetHandleVerifier [0x0x7ff628e87bd4+117460]\n\tGetHandleVerifier [0x0x7ff628e87d8f+117903]\n\tGetHandleVerifier [0x0x7ff628e6dc68+11112]\n\tBaseThreadInitThunk [0x0x7ff9038ce8d7+23]\n\tRtlUserThreadStart [0x0x7ff904e8c53c+44]\n"}} | headers=HTTPHeaderDict({'Content-Length': '1377', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:09:14 PM: DEBUG: Finished Request
+10/23/2025 05:09:14 PM: DEBUG: GET http://localhost:52839/session/e70897577562009712d3123c60ecb75e/screenshot {}
+10/23/2025 05:09:14 PM: DEBUG: http://localhost:52839 "GET /session/e70897577562009712d3123c60ecb75e/screenshot HTTP/1.1" 404 0
+10/23/2025 05:09:14 PM: DEBUG: Remote response: status=404 | data={"value":{"error":"invalid session id","message":"invalid session id","stacktrace":"\tGetHandleVerifier [0x0x7ff628e7e995+80021]\n\tGetHandleVerifier [0x0x7ff628e7e9f0+80112]\n\t(No symbol) [0x0x7ff628c00425]\n\t(No symbol) [0x0x7ff628c4864f]\n\t(No symbol) [0x0x7ff628c810f2]\n\t(No symbol) [0x0x7ff628c7b89f]\n\t(No symbol) [0x0x7ff628c7a94a]\n\t(No symbol) [0x0x7ff628bca765]\n\tGetHandleVerifier [0x0x7ff62913dd4d+2960461]\n\tGetHandleVerifier [0x0x7ff62913800a+2936586]\n\tGetHandleVerifier [0x0x7ff629158a47+3070279]\n\tGetHandleVerifier [0x0x7ff628e9847e+185214]\n\tGetHandleVerifier [0x0x7ff628e9fecf+216527]\n\t(No symbol) [0x0x7ff628bc970e]\n\tGetHandleVerifier [0x0x7ff629276b38+4241976]\n\tBaseThreadInitThunk [0x0x7ff9038ce8d7+23]\n\tRtlUserThreadStart [0x0x7ff904e8c53c+44]\n"}} | headers=HTTPHeaderDict({'Content-Length': '792', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:09:14 PM: DEBUG: Finished Request
+10/23/2025 05:09:59 PM: DEBUG: Skipping Selenium Manager; path to chrome driver specified in Service class: C:\driver\chromedriver-win64\chromedriver.exe
+10/23/2025 05:09:59 PM: DEBUG: Started executable: `C:\driver\chromedriver-win64\chromedriver.exe` in a child process with pid: 8428 using 0 to output -3
+10/23/2025 05:10:00 PM: DEBUG: POST http://localhost:57794/session {'capabilities': {'firstMatch': [{}], 'alwaysMatch': {'browserName': 'chrome', 'pageLoadStrategy': <PageLoadStrategy.normal: 'normal'>, 'goog:chromeOptions': {'extensions': [], 'args': []}}}}
+10/23/2025 05:10:00 PM: DEBUG: Starting new HTTP connection (1): localhost:57794
+10/23/2025 05:10:00 PM: DEBUG: http://localhost:57794 "POST /session HTTP/1.1" 200 0
+10/23/2025 05:10:00 PM: DEBUG: Remote response: status=200 | data={"value":{"capabilities":{"acceptInsecureCerts":false,"browserName":"chrome","browserVersion":"141.0.7390.67","chrome":{"chromedriverVersion":"141.0.7390.65 (b2ec783d2b51a396804a4e3e33f6586be09a4e2d-refs/branch-heads/7390@{#2172})","userDataDir":"C:\\Users\\Asus\\AppData\\Local\\Temp\\scoped_dir8428_17527245"},"fedcm:accounts":true,"goog:chromeOptions":{"debuggerAddress":"localhost:57797"},"networkConnectionEnabled":false,"pageLoadStrategy":"normal","platformName":"windows","proxy":{},"setWindowRect":true,"strictFileInteractability":false,"timeouts":{"implicit":0,"pageLoad":300000,"script":30000},"unhandledPromptBehavior":"dismiss and notify","webauthn:extension:credBlob":true,"webauthn:extension:largeBlob":true,"webauthn:extension:minPinLength":true,"webauthn:extension:prf":true,"webauthn:virtualAuthenticators":true},"sessionId":"224912cc4a2a2c7eda2f66b1f2e6561f"}} | headers=HTTPHeaderDict({'Content-Length': '878', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:10:00 PM: DEBUG: Finished Request
+10/23/2025 05:10:00 PM: DEBUG: POST http://localhost:57794/session/224912cc4a2a2c7eda2f66b1f2e6561f/url {'url': 'https://tutorialsninja.com/demo/'}
+10/23/2025 05:10:01 PM: DEBUG: http://localhost:57794 "POST /session/224912cc4a2a2c7eda2f66b1f2e6561f/url HTTP/1.1" 200 0
+10/23/2025 05:10:01 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:10:01 PM: DEBUG: Finished Request
+10/23/2025 05:10:01 PM: DEBUG: POST http://localhost:57794/session/224912cc4a2a2c7eda2f66b1f2e6561f/window/maximize {}
+10/23/2025 05:10:02 PM: DEBUG: http://localhost:57794 "POST /session/224912cc4a2a2c7eda2f66b1f2e6561f/window/maximize HTTP/1.1" 200 0
+10/23/2025 05:10:02 PM: DEBUG: Remote response: status=200 | data={"value":{"height":928,"width":1552,"x":-8,"y":-8}} | headers=HTTPHeaderDict({'Content-Length': '51', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:10:02 PM: DEBUG: Finished Request
+10/23/2025 05:10:02 PM: DEBUG: POST http://localhost:57794/session/224912cc4a2a2c7eda2f66b1f2e6561f/timeouts {'implicit': 10000}
+10/23/2025 05:10:02 PM: DEBUG: http://localhost:57794 "POST /session/224912cc4a2a2c7eda2f66b1f2e6561f/timeouts HTTP/1.1" 200 0
+10/23/2025 05:10:02 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:10:02 PM: DEBUG: Finished Request
+10/23/2025 05:10:02 PM: DEBUG: POST http://localhost:57794/session/224912cc4a2a2c7eda2f66b1f2e6561f/element {'using': 'xpath', 'value': "//span[text() ='My Account']"}
+10/23/2025 05:10:02 PM: DEBUG: http://localhost:57794 "POST /session/224912cc4a2a2c7eda2f66b1f2e6561f/element HTTP/1.1" 200 0
+10/23/2025 05:10:02 PM: DEBUG: Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.AA366E0E2A4B0F002B3842F824F251C5.d.BA5FDC3D241A87169E8B15F569A59D0F.e.4"}} | headers=HTTPHeaderDict({'Content-Length': '125', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:10:02 PM: DEBUG: Finished Request
+10/23/2025 05:10:02 PM: DEBUG: POST http://localhost:57794/session/224912cc4a2a2c7eda2f66b1f2e6561f/element/f.AA366E0E2A4B0F002B3842F824F251C5.d.BA5FDC3D241A87169E8B15F569A59D0F.e.4/click {}
+10/23/2025 05:10:02 PM: DEBUG: http://localhost:57794 "POST /session/224912cc4a2a2c7eda2f66b1f2e6561f/element/f.AA366E0E2A4B0F002B3842F824F251C5.d.BA5FDC3D241A87169E8B15F569A59D0F.e.4/click HTTP/1.1" 200 0
+10/23/2025 05:10:02 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:10:02 PM: DEBUG: Finished Request
+10/23/2025 05:10:02 PM: DEBUG: POST http://localhost:57794/session/224912cc4a2a2c7eda2f66b1f2e6561f/element {'using': 'xpath', 'value': "//a[text() ='Register']"}
+10/23/2025 05:10:02 PM: DEBUG: http://localhost:57794 "POST /session/224912cc4a2a2c7eda2f66b1f2e6561f/element HTTP/1.1" 200 0
+10/23/2025 05:10:02 PM: DEBUG: Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.AA366E0E2A4B0F002B3842F824F251C5.d.BA5FDC3D241A87169E8B15F569A59D0F.e.54"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:10:02 PM: DEBUG: Finished Request
+10/23/2025 05:10:02 PM: DEBUG: POST http://localhost:57794/session/224912cc4a2a2c7eda2f66b1f2e6561f/element/f.AA366E0E2A4B0F002B3842F824F251C5.d.BA5FDC3D241A87169E8B15F569A59D0F.e.54/click {}
+10/23/2025 05:10:02 PM: DEBUG: http://localhost:57794 "POST /session/224912cc4a2a2c7eda2f66b1f2e6561f/element/f.AA366E0E2A4B0F002B3842F824F251C5.d.BA5FDC3D241A87169E8B15F569A59D0F.e.54/click HTTP/1.1" 200 0
+10/23/2025 05:10:02 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:10:02 PM: DEBUG: Finished Request
+10/23/2025 05:10:02 PM: DEBUG: POST http://localhost:57794/session/224912cc4a2a2c7eda2f66b1f2e6561f/element {'using': 'xpath', 'value': "//input[@name='firstname']"}
+10/23/2025 05:10:02 PM: DEBUG: http://localhost:57794 "POST /session/224912cc4a2a2c7eda2f66b1f2e6561f/element HTTP/1.1" 200 0
+10/23/2025 05:10:02 PM: DEBUG: Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.AA366E0E2A4B0F002B3842F824F251C5.d.6648C374F229F8E7831870888CF845FB.e.65"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:10:02 PM: DEBUG: Finished Request
+10/23/2025 05:10:02 PM: DEBUG: POST http://localhost:57794/session/224912cc4a2a2c7eda2f66b1f2e6561f/element/f.AA366E0E2A4B0F002B3842F824F251C5.d.6648C374F229F8E7831870888CF845FB.e.65/clear {}
+10/23/2025 05:10:02 PM: DEBUG: http://localhost:57794 "POST /session/224912cc4a2a2c7eda2f66b1f2e6561f/element/f.AA366E0E2A4B0F002B3842F824F251C5.d.6648C374F229F8E7831870888CF845FB.e.65/clear HTTP/1.1" 200 0
+10/23/2025 05:10:02 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:10:02 PM: DEBUG: Finished Request
+10/23/2025 05:10:02 PM: DEBUG: POST http://localhost:57794/session/224912cc4a2a2c7eda2f66b1f2e6561f/element/f.AA366E0E2A4B0F002B3842F824F251C5.d.6648C374F229F8E7831870888CF845FB.e.65/value {'text': 'John', 'value': ['J', 'o', 'h', 'n']}
+10/23/2025 05:10:02 PM: DEBUG: http://localhost:57794 "POST /session/224912cc4a2a2c7eda2f66b1f2e6561f/element/f.AA366E0E2A4B0F002B3842F824F251C5.d.6648C374F229F8E7831870888CF845FB.e.65/value HTTP/1.1" 200 0
+10/23/2025 05:10:02 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:10:02 PM: DEBUG: Finished Request
+10/23/2025 05:10:02 PM: DEBUG: POST http://localhost:57794/session/224912cc4a2a2c7eda2f66b1f2e6561f/element {'using': 'xpath', 'value': "//input[@name='lastname']"}
+10/23/2025 05:10:02 PM: DEBUG: http://localhost:57794 "POST /session/224912cc4a2a2c7eda2f66b1f2e6561f/element HTTP/1.1" 200 0
+10/23/2025 05:10:02 PM: DEBUG: Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.AA366E0E2A4B0F002B3842F824F251C5.d.6648C374F229F8E7831870888CF845FB.e.66"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:10:02 PM: DEBUG: Finished Request
+10/23/2025 05:10:02 PM: DEBUG: POST http://localhost:57794/session/224912cc4a2a2c7eda2f66b1f2e6561f/element/f.AA366E0E2A4B0F002B3842F824F251C5.d.6648C374F229F8E7831870888CF845FB.e.66/clear {}
+10/23/2025 05:10:02 PM: DEBUG: http://localhost:57794 "POST /session/224912cc4a2a2c7eda2f66b1f2e6561f/element/f.AA366E0E2A4B0F002B3842F824F251C5.d.6648C374F229F8E7831870888CF845FB.e.66/clear HTTP/1.1" 200 0
+10/23/2025 05:10:02 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:10:02 PM: DEBUG: Finished Request
+10/23/2025 05:10:02 PM: DEBUG: POST http://localhost:57794/session/224912cc4a2a2c7eda2f66b1f2e6561f/element/f.AA366E0E2A4B0F002B3842F824F251C5.d.6648C374F229F8E7831870888CF845FB.e.66/value {'text': 'Doe', 'value': ['D', 'o', 'e']}
+10/23/2025 05:10:03 PM: DEBUG: http://localhost:57794 "POST /session/224912cc4a2a2c7eda2f66b1f2e6561f/element/f.AA366E0E2A4B0F002B3842F824F251C5.d.6648C374F229F8E7831870888CF845FB.e.66/value HTTP/1.1" 200 0
+10/23/2025 05:10:03 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:10:03 PM: DEBUG: Finished Request
+10/23/2025 05:10:03 PM: DEBUG: POST http://localhost:57794/session/224912cc4a2a2c7eda2f66b1f2e6561f/element {'using': 'xpath', 'value': "//input[@name='email']"}
+10/23/2025 05:10:03 PM: DEBUG: http://localhost:57794 "POST /session/224912cc4a2a2c7eda2f66b1f2e6561f/element HTTP/1.1" 200 0
+10/23/2025 05:10:03 PM: DEBUG: Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.AA366E0E2A4B0F002B3842F824F251C5.d.6648C374F229F8E7831870888CF845FB.e.67"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:10:03 PM: DEBUG: Finished Request
+10/23/2025 05:10:03 PM: DEBUG: POST http://localhost:57794/session/224912cc4a2a2c7eda2f66b1f2e6561f/element/f.AA366E0E2A4B0F002B3842F824F251C5.d.6648C374F229F8E7831870888CF845FB.e.67/clear {}
+10/23/2025 05:10:03 PM: DEBUG: http://localhost:57794 "POST /session/224912cc4a2a2c7eda2f66b1f2e6561f/element/f.AA366E0E2A4B0F002B3842F824F251C5.d.6648C374F229F8E7831870888CF845FB.e.67/clear HTTP/1.1" 200 0
+10/23/2025 05:10:03 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:10:03 PM: DEBUG: Finished Request
+10/23/2025 05:10:03 PM: DEBUG: POST http://localhost:57794/session/224912cc4a2a2c7eda2f66b1f2e6561f/element/f.AA366E0E2A4B0F002B3842F824F251C5.d.6648C374F229F8E7831870888CF845FB.e.67/value {'text': '8ntod@gmail.com', 'value': ['8', 'n', 't', 'o', 'd', '@', 'g', 'm', 'a', 'i', 'l', '.', 'c', 'o', 'm']}
+10/23/2025 05:10:03 PM: DEBUG: http://localhost:57794 "POST /session/224912cc4a2a2c7eda2f66b1f2e6561f/element/f.AA366E0E2A4B0F002B3842F824F251C5.d.6648C374F229F8E7831870888CF845FB.e.67/value HTTP/1.1" 200 0
+10/23/2025 05:10:03 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:10:03 PM: DEBUG: Finished Request
+10/23/2025 05:10:03 PM: DEBUG: POST http://localhost:57794/session/224912cc4a2a2c7eda2f66b1f2e6561f/element {'using': 'xpath', 'value': "//input[@name='telephone']"}
+10/23/2025 05:10:03 PM: DEBUG: http://localhost:57794 "POST /session/224912cc4a2a2c7eda2f66b1f2e6561f/element HTTP/1.1" 200 0
+10/23/2025 05:10:03 PM: DEBUG: Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.AA366E0E2A4B0F002B3842F824F251C5.d.6648C374F229F8E7831870888CF845FB.e.68"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:10:03 PM: DEBUG: Finished Request
+10/23/2025 05:10:03 PM: DEBUG: POST http://localhost:57794/session/224912cc4a2a2c7eda2f66b1f2e6561f/element/f.AA366E0E2A4B0F002B3842F824F251C5.d.6648C374F229F8E7831870888CF845FB.e.68/clear {}
+10/23/2025 05:10:03 PM: DEBUG: http://localhost:57794 "POST /session/224912cc4a2a2c7eda2f66b1f2e6561f/element/f.AA366E0E2A4B0F002B3842F824F251C5.d.6648C374F229F8E7831870888CF845FB.e.68/clear HTTP/1.1" 200 0
+10/23/2025 05:10:03 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:10:03 PM: DEBUG: Finished Request
+10/23/2025 05:10:03 PM: DEBUG: POST http://localhost:57794/session/224912cc4a2a2c7eda2f66b1f2e6561f/element/f.AA366E0E2A4B0F002B3842F824F251C5.d.6648C374F229F8E7831870888CF845FB.e.68/value {'text': '12133344', 'value': ['1', '2', '1', '3', '3', '3', '4', '4']}
+10/23/2025 05:10:03 PM: DEBUG: http://localhost:57794 "POST /session/224912cc4a2a2c7eda2f66b1f2e6561f/element/f.AA366E0E2A4B0F002B3842F824F251C5.d.6648C374F229F8E7831870888CF845FB.e.68/value HTTP/1.1" 200 0
+10/23/2025 05:10:03 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:10:03 PM: DEBUG: Finished Request
+10/23/2025 05:10:03 PM: DEBUG: POST http://localhost:57794/session/224912cc4a2a2c7eda2f66b1f2e6561f/element {'using': 'xpath', 'value': "//input[@name='password']"}
+10/23/2025 05:10:03 PM: DEBUG: http://localhost:57794 "POST /session/224912cc4a2a2c7eda2f66b1f2e6561f/element HTTP/1.1" 200 0
+10/23/2025 05:10:03 PM: DEBUG: Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.AA366E0E2A4B0F002B3842F824F251C5.d.6648C374F229F8E7831870888CF845FB.e.69"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:10:03 PM: DEBUG: Finished Request
+10/23/2025 05:10:03 PM: DEBUG: POST http://localhost:57794/session/224912cc4a2a2c7eda2f66b1f2e6561f/element/f.AA366E0E2A4B0F002B3842F824F251C5.d.6648C374F229F8E7831870888CF845FB.e.69/clear {}
+10/23/2025 05:10:03 PM: DEBUG: http://localhost:57794 "POST /session/224912cc4a2a2c7eda2f66b1f2e6561f/element/f.AA366E0E2A4B0F002B3842F824F251C5.d.6648C374F229F8E7831870888CF845FB.e.69/clear HTTP/1.1" 200 0
+10/23/2025 05:10:03 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:10:03 PM: DEBUG: Finished Request
+10/23/2025 05:10:03 PM: DEBUG: POST http://localhost:57794/session/224912cc4a2a2c7eda2f66b1f2e6561f/element/f.AA366E0E2A4B0F002B3842F824F251C5.d.6648C374F229F8E7831870888CF845FB.e.69/value {'text': '12345', 'value': ['1', '2', '3', '4', '5']}
+10/23/2025 05:10:03 PM: DEBUG: http://localhost:57794 "POST /session/224912cc4a2a2c7eda2f66b1f2e6561f/element/f.AA366E0E2A4B0F002B3842F824F251C5.d.6648C374F229F8E7831870888CF845FB.e.69/value HTTP/1.1" 200 0
+10/23/2025 05:10:03 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:10:03 PM: DEBUG: Finished Request
+10/23/2025 05:10:03 PM: DEBUG: POST http://localhost:57794/session/224912cc4a2a2c7eda2f66b1f2e6561f/element {'using': 'xpath', 'value': "//input[@name='confirm']"}
+10/23/2025 05:10:03 PM: DEBUG: http://localhost:57794 "POST /session/224912cc4a2a2c7eda2f66b1f2e6561f/element HTTP/1.1" 200 0
+10/23/2025 05:10:03 PM: DEBUG: Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.AA366E0E2A4B0F002B3842F824F251C5.d.6648C374F229F8E7831870888CF845FB.e.70"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:10:03 PM: DEBUG: Finished Request
+10/23/2025 05:10:03 PM: DEBUG: POST http://localhost:57794/session/224912cc4a2a2c7eda2f66b1f2e6561f/element/f.AA366E0E2A4B0F002B3842F824F251C5.d.6648C374F229F8E7831870888CF845FB.e.70/clear {}
+10/23/2025 05:10:03 PM: DEBUG: http://localhost:57794 "POST /session/224912cc4a2a2c7eda2f66b1f2e6561f/element/f.AA366E0E2A4B0F002B3842F824F251C5.d.6648C374F229F8E7831870888CF845FB.e.70/clear HTTP/1.1" 200 0
+10/23/2025 05:10:03 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:10:03 PM: DEBUG: Finished Request
+10/23/2025 05:10:03 PM: DEBUG: POST http://localhost:57794/session/224912cc4a2a2c7eda2f66b1f2e6561f/element/f.AA366E0E2A4B0F002B3842F824F251C5.d.6648C374F229F8E7831870888CF845FB.e.70/value {'text': '12345', 'value': ['1', '2', '3', '4', '5']}
+10/23/2025 05:10:03 PM: DEBUG: http://localhost:57794 "POST /session/224912cc4a2a2c7eda2f66b1f2e6561f/element/f.AA366E0E2A4B0F002B3842F824F251C5.d.6648C374F229F8E7831870888CF845FB.e.70/value HTTP/1.1" 200 0
+10/23/2025 05:10:03 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:10:03 PM: DEBUG: Finished Request
+10/23/2025 05:10:03 PM: DEBUG: POST http://localhost:57794/session/224912cc4a2a2c7eda2f66b1f2e6561f/element {'using': 'xpath', 'value': "//label[text()='Yes']"}
+10/23/2025 05:10:03 PM: DEBUG: http://localhost:57794 "POST /session/224912cc4a2a2c7eda2f66b1f2e6561f/element HTTP/1.1" 200 0
+10/23/2025 05:10:03 PM: DEBUG: Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.AA366E0E2A4B0F002B3842F824F251C5.d.6648C374F229F8E7831870888CF845FB.e.95"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:10:03 PM: DEBUG: Finished Request
+10/23/2025 05:10:03 PM: DEBUG: POST http://localhost:57794/session/224912cc4a2a2c7eda2f66b1f2e6561f/element/f.AA366E0E2A4B0F002B3842F824F251C5.d.6648C374F229F8E7831870888CF845FB.e.95/click {}
+10/23/2025 05:10:03 PM: DEBUG: http://localhost:57794 "POST /session/224912cc4a2a2c7eda2f66b1f2e6561f/element/f.AA366E0E2A4B0F002B3842F824F251C5.d.6648C374F229F8E7831870888CF845FB.e.95/click HTTP/1.1" 200 0
+10/23/2025 05:10:03 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:10:03 PM: DEBUG: Finished Request
+10/23/2025 05:10:03 PM: DEBUG: POST http://localhost:57794/session/224912cc4a2a2c7eda2f66b1f2e6561f/element {'using': 'xpath', 'value': "//input[@name='agree']"}
+10/23/2025 05:10:03 PM: DEBUG: http://localhost:57794 "POST /session/224912cc4a2a2c7eda2f66b1f2e6561f/element HTTP/1.1" 200 0
+10/23/2025 05:10:03 PM: DEBUG: Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.AA366E0E2A4B0F002B3842F824F251C5.d.6648C374F229F8E7831870888CF845FB.e.73"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:10:03 PM: DEBUG: Finished Request
+10/23/2025 05:10:03 PM: DEBUG: POST http://localhost:57794/session/224912cc4a2a2c7eda2f66b1f2e6561f/element/f.AA366E0E2A4B0F002B3842F824F251C5.d.6648C374F229F8E7831870888CF845FB.e.73/click {}
+10/23/2025 05:10:03 PM: DEBUG: http://localhost:57794 "POST /session/224912cc4a2a2c7eda2f66b1f2e6561f/element/f.AA366E0E2A4B0F002B3842F824F251C5.d.6648C374F229F8E7831870888CF845FB.e.73/click HTTP/1.1" 200 0
+10/23/2025 05:10:03 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:10:03 PM: DEBUG: Finished Request
+10/23/2025 05:10:03 PM: DEBUG: POST http://localhost:57794/session/224912cc4a2a2c7eda2f66b1f2e6561f/element {'using': 'xpath', 'value': "//input[@type='submit']"}
+10/23/2025 05:10:03 PM: DEBUG: http://localhost:57794 "POST /session/224912cc4a2a2c7eda2f66b1f2e6561f/element HTTP/1.1" 200 0
+10/23/2025 05:10:03 PM: DEBUG: Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.AA366E0E2A4B0F002B3842F824F251C5.d.6648C374F229F8E7831870888CF845FB.e.86"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:10:03 PM: DEBUG: Finished Request
+10/23/2025 05:10:03 PM: DEBUG: POST http://localhost:57794/session/224912cc4a2a2c7eda2f66b1f2e6561f/element/f.AA366E0E2A4B0F002B3842F824F251C5.d.6648C374F229F8E7831870888CF845FB.e.86/click {}
+10/23/2025 05:10:04 PM: DEBUG: http://localhost:57794 "POST /session/224912cc4a2a2c7eda2f66b1f2e6561f/element/f.AA366E0E2A4B0F002B3842F824F251C5.d.6648C374F229F8E7831870888CF845FB.e.86/click HTTP/1.1" 200 0
+10/23/2025 05:10:04 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:10:04 PM: DEBUG: Finished Request
+10/23/2025 05:10:08 PM: DEBUG: POST http://localhost:57794/session/224912cc4a2a2c7eda2f66b1f2e6561f/element {'using': 'xpath', 'value': "//h1[normalize-space()='Your Account Has Been Created!']"}
+10/23/2025 05:10:08 PM: DEBUG: http://localhost:57794 "POST /session/224912cc4a2a2c7eda2f66b1f2e6561f/element HTTP/1.1" 200 0
+10/23/2025 05:10:08 PM: DEBUG: Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.AA366E0E2A4B0F002B3842F824F251C5.d.C5A77FF8C66714B0D39F9C3245713831.e.103"}} | headers=HTTPHeaderDict({'Content-Length': '127', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:10:08 PM: DEBUG: Finished Request
+10/23/2025 05:10:08 PM: DEBUG: GET http://localhost:57794/session/224912cc4a2a2c7eda2f66b1f2e6561f/element/f.AA366E0E2A4B0F002B3842F824F251C5.d.C5A77FF8C66714B0D39F9C3245713831.e.103/text {}
+10/23/2025 05:10:08 PM: DEBUG: http://localhost:57794 "GET /session/224912cc4a2a2c7eda2f66b1f2e6561f/element/f.AA366E0E2A4B0F002B3842F824F251C5.d.C5A77FF8C66714B0D39F9C3245713831.e.103/text HTTP/1.1" 200 0
+10/23/2025 05:10:08 PM: DEBUG: Remote response: status=200 | data={"value":"Your Account Has Been Created!"} | headers=HTTPHeaderDict({'Content-Length': '42', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:10:08 PM: DEBUG: Finished Request
+10/23/2025 05:10:08 PM: DEBUG: DELETE http://localhost:57794/session/224912cc4a2a2c7eda2f66b1f2e6561f/window {}
+10/23/2025 05:10:08 PM: DEBUG: http://localhost:57794 "DELETE /session/224912cc4a2a2c7eda2f66b1f2e6561f/window HTTP/1.1" 200 0
+10/23/2025 05:10:08 PM: DEBUG: Remote response: status=200 | data={"value":[]} | headers=HTTPHeaderDict({'Content-Length': '12', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:10:08 PM: DEBUG: Finished Request
+10/23/2025 05:10:42 PM: DEBUG: Skipping Selenium Manager; path to chrome driver specified in Service class: C:\driver\chromedriver-win64\chromedriver.exe
+10/23/2025 05:10:42 PM: DEBUG: Started executable: `C:\driver\chromedriver-win64\chromedriver.exe` in a child process with pid: 15892 using 0 to output -3
+10/23/2025 05:10:43 PM: DEBUG: POST http://localhost:55385/session {'capabilities': {'firstMatch': [{}], 'alwaysMatch': {'browserName': 'chrome', 'pageLoadStrategy': <PageLoadStrategy.normal: 'normal'>, 'goog:chromeOptions': {'extensions': [], 'args': []}}}}
+10/23/2025 05:10:43 PM: DEBUG: Starting new HTTP connection (1): localhost:55385
+10/23/2025 05:10:43 PM: DEBUG: http://localhost:55385 "POST /session HTTP/1.1" 200 0
+10/23/2025 05:10:43 PM: DEBUG: Remote response: status=200 | data={"value":{"capabilities":{"acceptInsecureCerts":false,"browserName":"chrome","browserVersion":"141.0.7390.67","chrome":{"chromedriverVersion":"141.0.7390.65 (b2ec783d2b51a396804a4e3e33f6586be09a4e2d-refs/branch-heads/7390@{#2172})","userDataDir":"C:\\Users\\Asus\\AppData\\Local\\Temp\\scoped_dir15892_1520321038"},"fedcm:accounts":true,"goog:chromeOptions":{"debuggerAddress":"localhost:55388"},"networkConnectionEnabled":false,"pageLoadStrategy":"normal","platformName":"windows","proxy":{},"setWindowRect":true,"strictFileInteractability":false,"timeouts":{"implicit":0,"pageLoad":300000,"script":30000},"unhandledPromptBehavior":"dismiss and notify","webauthn:extension:credBlob":true,"webauthn:extension:largeBlob":true,"webauthn:extension:minPinLength":true,"webauthn:extension:prf":true,"webauthn:virtualAuthenticators":true},"sessionId":"a187f4bace9b81c2915316a87310f33f"}} | headers=HTTPHeaderDict({'Content-Length': '881', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:10:43 PM: DEBUG: Finished Request
+10/23/2025 05:10:43 PM: DEBUG: POST http://localhost:55385/session/a187f4bace9b81c2915316a87310f33f/url {'url': 'https://tutorialsninja.com/demo/'}
+10/23/2025 05:10:44 PM: DEBUG: http://localhost:55385 "POST /session/a187f4bace9b81c2915316a87310f33f/url HTTP/1.1" 200 0
+10/23/2025 05:10:44 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:10:44 PM: DEBUG: Finished Request
+10/23/2025 05:10:44 PM: DEBUG: POST http://localhost:55385/session/a187f4bace9b81c2915316a87310f33f/window/maximize {}
+10/23/2025 05:10:44 PM: DEBUG: http://localhost:55385 "POST /session/a187f4bace9b81c2915316a87310f33f/window/maximize HTTP/1.1" 200 0
+10/23/2025 05:10:44 PM: DEBUG: Remote response: status=200 | data={"value":{"height":928,"width":1552,"x":-8,"y":-8}} | headers=HTTPHeaderDict({'Content-Length': '51', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:10:44 PM: DEBUG: Finished Request
+10/23/2025 05:10:44 PM: DEBUG: POST http://localhost:55385/session/a187f4bace9b81c2915316a87310f33f/timeouts {'implicit': 10000}
+10/23/2025 05:10:44 PM: DEBUG: http://localhost:55385 "POST /session/a187f4bace9b81c2915316a87310f33f/timeouts HTTP/1.1" 200 0
+10/23/2025 05:10:44 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:10:44 PM: DEBUG: Finished Request
+10/23/2025 05:10:44 PM: DEBUG: POST http://localhost:55385/session/a187f4bace9b81c2915316a87310f33f/element {'using': 'xpath', 'value': "//span[text() ='My Account']"}
+10/23/2025 05:10:44 PM: DEBUG: http://localhost:55385 "POST /session/a187f4bace9b81c2915316a87310f33f/element HTTP/1.1" 200 0
+10/23/2025 05:10:44 PM: DEBUG: Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.1B306255992CB776820D9520800719A0.d.5BF1CEED3A5A08BFF2E27BB27A2D8009.e.8"}} | headers=HTTPHeaderDict({'Content-Length': '125', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:10:44 PM: DEBUG: Finished Request
+10/23/2025 05:10:44 PM: DEBUG: POST http://localhost:55385/session/a187f4bace9b81c2915316a87310f33f/element/f.1B306255992CB776820D9520800719A0.d.5BF1CEED3A5A08BFF2E27BB27A2D8009.e.8/click {}
+10/23/2025 05:10:44 PM: DEBUG: http://localhost:55385 "POST /session/a187f4bace9b81c2915316a87310f33f/element/f.1B306255992CB776820D9520800719A0.d.5BF1CEED3A5A08BFF2E27BB27A2D8009.e.8/click HTTP/1.1" 200 0
+10/23/2025 05:10:44 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:10:44 PM: DEBUG: Finished Request
+10/23/2025 05:10:44 PM: DEBUG: POST http://localhost:55385/session/a187f4bace9b81c2915316a87310f33f/element {'using': 'xpath', 'value': "//a[text() ='Register']"}
+10/23/2025 05:10:44 PM: DEBUG: http://localhost:55385 "POST /session/a187f4bace9b81c2915316a87310f33f/element HTTP/1.1" 200 0
+10/23/2025 05:10:44 PM: DEBUG: Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.1B306255992CB776820D9520800719A0.d.5BF1CEED3A5A08BFF2E27BB27A2D8009.e.66"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:10:44 PM: DEBUG: Finished Request
+10/23/2025 05:10:44 PM: DEBUG: POST http://localhost:55385/session/a187f4bace9b81c2915316a87310f33f/element/f.1B306255992CB776820D9520800719A0.d.5BF1CEED3A5A08BFF2E27BB27A2D8009.e.66/click {}
+10/23/2025 05:10:45 PM: DEBUG: http://localhost:55385 "POST /session/a187f4bace9b81c2915316a87310f33f/element/f.1B306255992CB776820D9520800719A0.d.5BF1CEED3A5A08BFF2E27BB27A2D8009.e.66/click HTTP/1.1" 200 0
+10/23/2025 05:10:45 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:10:45 PM: DEBUG: Finished Request
+10/23/2025 05:10:45 PM: DEBUG: POST http://localhost:55385/session/a187f4bace9b81c2915316a87310f33f/element {'using': 'xpath', 'value': "//input[@name='firstname']"}
+10/23/2025 05:10:45 PM: DEBUG: http://localhost:55385 "POST /session/a187f4bace9b81c2915316a87310f33f/element HTTP/1.1" 200 0
+10/23/2025 05:10:45 PM: DEBUG: Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.1B306255992CB776820D9520800719A0.d.4109AF4F68E30F7B9BAC28A428A7ED8B.e.70"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:10:45 PM: DEBUG: Finished Request
+10/23/2025 05:10:45 PM: DEBUG: POST http://localhost:55385/session/a187f4bace9b81c2915316a87310f33f/element/f.1B306255992CB776820D9520800719A0.d.4109AF4F68E30F7B9BAC28A428A7ED8B.e.70/clear {}
+10/23/2025 05:10:45 PM: DEBUG: http://localhost:55385 "POST /session/a187f4bace9b81c2915316a87310f33f/element/f.1B306255992CB776820D9520800719A0.d.4109AF4F68E30F7B9BAC28A428A7ED8B.e.70/clear HTTP/1.1" 200 0
+10/23/2025 05:10:45 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:10:45 PM: DEBUG: Finished Request
+10/23/2025 05:10:45 PM: DEBUG: POST http://localhost:55385/session/a187f4bace9b81c2915316a87310f33f/element/f.1B306255992CB776820D9520800719A0.d.4109AF4F68E30F7B9BAC28A428A7ED8B.e.70/value {'text': 'John', 'value': ['J', 'o', 'h', 'n']}
+10/23/2025 05:10:45 PM: DEBUG: http://localhost:55385 "POST /session/a187f4bace9b81c2915316a87310f33f/element/f.1B306255992CB776820D9520800719A0.d.4109AF4F68E30F7B9BAC28A428A7ED8B.e.70/value HTTP/1.1" 200 0
+10/23/2025 05:10:45 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:10:45 PM: DEBUG: Finished Request
+10/23/2025 05:10:45 PM: DEBUG: POST http://localhost:55385/session/a187f4bace9b81c2915316a87310f33f/element {'using': 'xpath', 'value': "//input[@name='lastname']"}
+10/23/2025 05:10:45 PM: DEBUG: http://localhost:55385 "POST /session/a187f4bace9b81c2915316a87310f33f/element HTTP/1.1" 200 0
+10/23/2025 05:10:45 PM: DEBUG: Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.1B306255992CB776820D9520800719A0.d.4109AF4F68E30F7B9BAC28A428A7ED8B.e.71"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:10:45 PM: DEBUG: Finished Request
+10/23/2025 05:10:45 PM: DEBUG: POST http://localhost:55385/session/a187f4bace9b81c2915316a87310f33f/element/f.1B306255992CB776820D9520800719A0.d.4109AF4F68E30F7B9BAC28A428A7ED8B.e.71/clear {}
+10/23/2025 05:10:45 PM: DEBUG: http://localhost:55385 "POST /session/a187f4bace9b81c2915316a87310f33f/element/f.1B306255992CB776820D9520800719A0.d.4109AF4F68E30F7B9BAC28A428A7ED8B.e.71/clear HTTP/1.1" 200 0
+10/23/2025 05:10:45 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:10:45 PM: DEBUG: Finished Request
+10/23/2025 05:10:45 PM: DEBUG: POST http://localhost:55385/session/a187f4bace9b81c2915316a87310f33f/element/f.1B306255992CB776820D9520800719A0.d.4109AF4F68E30F7B9BAC28A428A7ED8B.e.71/value {'text': 'Doe', 'value': ['D', 'o', 'e']}
+10/23/2025 05:10:45 PM: DEBUG: http://localhost:55385 "POST /session/a187f4bace9b81c2915316a87310f33f/element/f.1B306255992CB776820D9520800719A0.d.4109AF4F68E30F7B9BAC28A428A7ED8B.e.71/value HTTP/1.1" 200 0
+10/23/2025 05:10:45 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:10:45 PM: DEBUG: Finished Request
+10/23/2025 05:10:45 PM: DEBUG: POST http://localhost:55385/session/a187f4bace9b81c2915316a87310f33f/element {'using': 'xpath', 'value': "//input[@name='email']"}
+10/23/2025 05:10:45 PM: DEBUG: http://localhost:55385 "POST /session/a187f4bace9b81c2915316a87310f33f/element HTTP/1.1" 200 0
+10/23/2025 05:10:45 PM: DEBUG: Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.1B306255992CB776820D9520800719A0.d.4109AF4F68E30F7B9BAC28A428A7ED8B.e.72"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:10:45 PM: DEBUG: Finished Request
+10/23/2025 05:10:45 PM: DEBUG: POST http://localhost:55385/session/a187f4bace9b81c2915316a87310f33f/element/f.1B306255992CB776820D9520800719A0.d.4109AF4F68E30F7B9BAC28A428A7ED8B.e.72/clear {}
+10/23/2025 05:10:45 PM: DEBUG: http://localhost:55385 "POST /session/a187f4bace9b81c2915316a87310f33f/element/f.1B306255992CB776820D9520800719A0.d.4109AF4F68E30F7B9BAC28A428A7ED8B.e.72/clear HTTP/1.1" 200 0
+10/23/2025 05:10:45 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:10:45 PM: DEBUG: Finished Request
+10/23/2025 05:10:45 PM: DEBUG: POST http://localhost:55385/session/a187f4bace9b81c2915316a87310f33f/element/f.1B306255992CB776820D9520800719A0.d.4109AF4F68E30F7B9BAC28A428A7ED8B.e.72/value {'text': '8d5bu@gmail.com', 'value': ['8', 'd', '5', 'b', 'u', '@', 'g', 'm', 'a', 'i', 'l', '.', 'c', 'o', 'm']}
+10/23/2025 05:10:45 PM: DEBUG: http://localhost:55385 "POST /session/a187f4bace9b81c2915316a87310f33f/element/f.1B306255992CB776820D9520800719A0.d.4109AF4F68E30F7B9BAC28A428A7ED8B.e.72/value HTTP/1.1" 200 0
+10/23/2025 05:10:45 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:10:45 PM: DEBUG: Finished Request
+10/23/2025 05:10:45 PM: DEBUG: POST http://localhost:55385/session/a187f4bace9b81c2915316a87310f33f/element {'using': 'xpath', 'value': "//input[@name='telephone']"}
+10/23/2025 05:10:45 PM: DEBUG: http://localhost:55385 "POST /session/a187f4bace9b81c2915316a87310f33f/element HTTP/1.1" 200 0
+10/23/2025 05:10:45 PM: DEBUG: Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.1B306255992CB776820D9520800719A0.d.4109AF4F68E30F7B9BAC28A428A7ED8B.e.73"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:10:45 PM: DEBUG: Finished Request
+10/23/2025 05:10:45 PM: DEBUG: POST http://localhost:55385/session/a187f4bace9b81c2915316a87310f33f/element/f.1B306255992CB776820D9520800719A0.d.4109AF4F68E30F7B9BAC28A428A7ED8B.e.73/clear {}
+10/23/2025 05:10:45 PM: DEBUG: http://localhost:55385 "POST /session/a187f4bace9b81c2915316a87310f33f/element/f.1B306255992CB776820D9520800719A0.d.4109AF4F68E30F7B9BAC28A428A7ED8B.e.73/clear HTTP/1.1" 200 0
+10/23/2025 05:10:45 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:10:45 PM: DEBUG: Finished Request
+10/23/2025 05:10:45 PM: DEBUG: POST http://localhost:55385/session/a187f4bace9b81c2915316a87310f33f/element/f.1B306255992CB776820D9520800719A0.d.4109AF4F68E30F7B9BAC28A428A7ED8B.e.73/value {'text': '12133344', 'value': ['1', '2', '1', '3', '3', '3', '4', '4']}
+10/23/2025 05:10:45 PM: DEBUG: http://localhost:55385 "POST /session/a187f4bace9b81c2915316a87310f33f/element/f.1B306255992CB776820D9520800719A0.d.4109AF4F68E30F7B9BAC28A428A7ED8B.e.73/value HTTP/1.1" 200 0
+10/23/2025 05:10:45 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:10:45 PM: DEBUG: Finished Request
+10/23/2025 05:10:45 PM: DEBUG: POST http://localhost:55385/session/a187f4bace9b81c2915316a87310f33f/element {'using': 'xpath', 'value': "//input[@name='password']"}
+10/23/2025 05:10:45 PM: DEBUG: http://localhost:55385 "POST /session/a187f4bace9b81c2915316a87310f33f/element HTTP/1.1" 200 0
+10/23/2025 05:10:45 PM: DEBUG: Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.1B306255992CB776820D9520800719A0.d.4109AF4F68E30F7B9BAC28A428A7ED8B.e.74"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:10:45 PM: DEBUG: Finished Request
+10/23/2025 05:10:45 PM: DEBUG: POST http://localhost:55385/session/a187f4bace9b81c2915316a87310f33f/element/f.1B306255992CB776820D9520800719A0.d.4109AF4F68E30F7B9BAC28A428A7ED8B.e.74/clear {}
+10/23/2025 05:10:45 PM: DEBUG: http://localhost:55385 "POST /session/a187f4bace9b81c2915316a87310f33f/element/f.1B306255992CB776820D9520800719A0.d.4109AF4F68E30F7B9BAC28A428A7ED8B.e.74/clear HTTP/1.1" 200 0
+10/23/2025 05:10:45 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:10:45 PM: DEBUG: Finished Request
+10/23/2025 05:10:45 PM: DEBUG: POST http://localhost:55385/session/a187f4bace9b81c2915316a87310f33f/element/f.1B306255992CB776820D9520800719A0.d.4109AF4F68E30F7B9BAC28A428A7ED8B.e.74/value {'text': '12345', 'value': ['1', '2', '3', '4', '5']}
+10/23/2025 05:10:45 PM: DEBUG: http://localhost:55385 "POST /session/a187f4bace9b81c2915316a87310f33f/element/f.1B306255992CB776820D9520800719A0.d.4109AF4F68E30F7B9BAC28A428A7ED8B.e.74/value HTTP/1.1" 200 0
+10/23/2025 05:10:45 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:10:45 PM: DEBUG: Finished Request
+10/23/2025 05:10:45 PM: DEBUG: POST http://localhost:55385/session/a187f4bace9b81c2915316a87310f33f/element {'using': 'xpath', 'value': "//input[@name='confirm']"}
+10/23/2025 05:10:45 PM: DEBUG: http://localhost:55385 "POST /session/a187f4bace9b81c2915316a87310f33f/element HTTP/1.1" 200 0
+10/23/2025 05:10:45 PM: DEBUG: Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.1B306255992CB776820D9520800719A0.d.4109AF4F68E30F7B9BAC28A428A7ED8B.e.75"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:10:45 PM: DEBUG: Finished Request
+10/23/2025 05:10:45 PM: DEBUG: POST http://localhost:55385/session/a187f4bace9b81c2915316a87310f33f/element/f.1B306255992CB776820D9520800719A0.d.4109AF4F68E30F7B9BAC28A428A7ED8B.e.75/clear {}
+10/23/2025 05:10:45 PM: DEBUG: http://localhost:55385 "POST /session/a187f4bace9b81c2915316a87310f33f/element/f.1B306255992CB776820D9520800719A0.d.4109AF4F68E30F7B9BAC28A428A7ED8B.e.75/clear HTTP/1.1" 200 0
+10/23/2025 05:10:45 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:10:45 PM: DEBUG: Finished Request
+10/23/2025 05:10:45 PM: DEBUG: POST http://localhost:55385/session/a187f4bace9b81c2915316a87310f33f/element/f.1B306255992CB776820D9520800719A0.d.4109AF4F68E30F7B9BAC28A428A7ED8B.e.75/value {'text': '12345', 'value': ['1', '2', '3', '4', '5']}
+10/23/2025 05:10:45 PM: DEBUG: http://localhost:55385 "POST /session/a187f4bace9b81c2915316a87310f33f/element/f.1B306255992CB776820D9520800719A0.d.4109AF4F68E30F7B9BAC28A428A7ED8B.e.75/value HTTP/1.1" 200 0
+10/23/2025 05:10:45 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:10:45 PM: DEBUG: Finished Request
+10/23/2025 05:10:45 PM: DEBUG: POST http://localhost:55385/session/a187f4bace9b81c2915316a87310f33f/element {'using': 'xpath', 'value': "//label[text()='Yes']"}
+10/23/2025 05:10:45 PM: DEBUG: http://localhost:55385 "POST /session/a187f4bace9b81c2915316a87310f33f/element HTTP/1.1" 200 0
+10/23/2025 05:10:45 PM: DEBUG: Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.1B306255992CB776820D9520800719A0.d.4109AF4F68E30F7B9BAC28A428A7ED8B.e.101"}} | headers=HTTPHeaderDict({'Content-Length': '127', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:10:45 PM: DEBUG: Finished Request
+10/23/2025 05:10:45 PM: DEBUG: POST http://localhost:55385/session/a187f4bace9b81c2915316a87310f33f/element/f.1B306255992CB776820D9520800719A0.d.4109AF4F68E30F7B9BAC28A428A7ED8B.e.101/click {}
+10/23/2025 05:10:45 PM: DEBUG: http://localhost:55385 "POST /session/a187f4bace9b81c2915316a87310f33f/element/f.1B306255992CB776820D9520800719A0.d.4109AF4F68E30F7B9BAC28A428A7ED8B.e.101/click HTTP/1.1" 200 0
+10/23/2025 05:10:45 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:10:45 PM: DEBUG: Finished Request
+10/23/2025 05:10:45 PM: DEBUG: POST http://localhost:55385/session/a187f4bace9b81c2915316a87310f33f/element {'using': 'xpath', 'value': "//input[@name='agree']"}
+10/23/2025 05:10:45 PM: DEBUG: http://localhost:55385 "POST /session/a187f4bace9b81c2915316a87310f33f/element HTTP/1.1" 200 0
+10/23/2025 05:10:45 PM: DEBUG: Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.1B306255992CB776820D9520800719A0.d.4109AF4F68E30F7B9BAC28A428A7ED8B.e.78"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:10:45 PM: DEBUG: Finished Request
+10/23/2025 05:10:45 PM: DEBUG: POST http://localhost:55385/session/a187f4bace9b81c2915316a87310f33f/element/f.1B306255992CB776820D9520800719A0.d.4109AF4F68E30F7B9BAC28A428A7ED8B.e.78/click {}
+10/23/2025 05:10:46 PM: DEBUG: http://localhost:55385 "POST /session/a187f4bace9b81c2915316a87310f33f/element/f.1B306255992CB776820D9520800719A0.d.4109AF4F68E30F7B9BAC28A428A7ED8B.e.78/click HTTP/1.1" 200 0
+10/23/2025 05:10:46 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:10:46 PM: DEBUG: Finished Request
+10/23/2025 05:10:46 PM: DEBUG: POST http://localhost:55385/session/a187f4bace9b81c2915316a87310f33f/element {'using': 'xpath', 'value': "//input[@type='submit']"}
+10/23/2025 05:10:46 PM: DEBUG: http://localhost:55385 "POST /session/a187f4bace9b81c2915316a87310f33f/element HTTP/1.1" 200 0
+10/23/2025 05:10:46 PM: DEBUG: Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.1B306255992CB776820D9520800719A0.d.4109AF4F68E30F7B9BAC28A428A7ED8B.e.91"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:10:46 PM: DEBUG: Finished Request
+10/23/2025 05:10:46 PM: DEBUG: POST http://localhost:55385/session/a187f4bace9b81c2915316a87310f33f/element/f.1B306255992CB776820D9520800719A0.d.4109AF4F68E30F7B9BAC28A428A7ED8B.e.91/click {}
+10/23/2025 05:10:46 PM: DEBUG: http://localhost:55385 "POST /session/a187f4bace9b81c2915316a87310f33f/element/f.1B306255992CB776820D9520800719A0.d.4109AF4F68E30F7B9BAC28A428A7ED8B.e.91/click HTTP/1.1" 200 0
+10/23/2025 05:10:46 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:10:46 PM: DEBUG: Finished Request
+10/23/2025 05:10:50 PM: DEBUG: POST http://localhost:55385/session/a187f4bace9b81c2915316a87310f33f/element {'using': 'xpath', 'value': "//h1[normalize-space()='Your Account Has Been Created!']"}
+10/23/2025 05:10:50 PM: DEBUG: http://localhost:55385 "POST /session/a187f4bace9b81c2915316a87310f33f/element HTTP/1.1" 200 0
+10/23/2025 05:10:50 PM: DEBUG: Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.1B306255992CB776820D9520800719A0.d.1FF9B46AADB57DCC738C7AFD1A4495CB.e.110"}} | headers=HTTPHeaderDict({'Content-Length': '127', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:10:50 PM: DEBUG: Finished Request
+10/23/2025 05:10:50 PM: DEBUG: GET http://localhost:55385/session/a187f4bace9b81c2915316a87310f33f/element/f.1B306255992CB776820D9520800719A0.d.1FF9B46AADB57DCC738C7AFD1A4495CB.e.110/text {}
+10/23/2025 05:10:50 PM: DEBUG: http://localhost:55385 "GET /session/a187f4bace9b81c2915316a87310f33f/element/f.1B306255992CB776820D9520800719A0.d.1FF9B46AADB57DCC738C7AFD1A4495CB.e.110/text HTTP/1.1" 200 0
+10/23/2025 05:10:50 PM: DEBUG: Remote response: status=200 | data={"value":"Your Account Has Been Created!"} | headers=HTTPHeaderDict({'Content-Length': '42', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:10:50 PM: DEBUG: Finished Request
+10/23/2025 05:10:50 PM: DEBUG: DELETE http://localhost:55385/session/a187f4bace9b81c2915316a87310f33f/window {}
+10/23/2025 05:10:50 PM: DEBUG: http://localhost:55385 "DELETE /session/a187f4bace9b81c2915316a87310f33f/window HTTP/1.1" 200 0
+10/23/2025 05:10:50 PM: DEBUG: Remote response: status=200 | data={"value":[]} | headers=HTTPHeaderDict({'Content-Length': '12', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:10:50 PM: DEBUG: Finished Request
+10/23/2025 05:18:52 PM: INFO: **** test_001_AccountRegistration started *** 
+10/23/2025 05:24:22 PM: INFO: **** test_001_AccountRegistration started *** 
+10/23/2025 05:24:24 PM: INFO: Enter details
+10/23/2025 05:24:25 PM: INFO: click on continue
+10/23/2025 05:26:00 PM: INFO: **** test_001_AccountRegistration started *** 
+10/23/2025 05:26:02 PM: INFO: Enter details
+10/23/2025 05:26:03 PM: INFO: click on continue
+10/23/2025 05:26:44 PM: INFO: **** test_001_AccountRegistration started *** 
+10/23/2025 05:26:45 PM: INFO: Enter details
+10/23/2025 05:26:47 PM: INFO: click on continue
+10/23/2025 05:26:52 PM: INFO: test_tc_001__AccountRegistration finished
+10/23/2025 05:27:28 PM: DEBUG: Skipping Selenium Manager; path to chrome driver specified in Service class: C:\driver\chromedriver-win64\chromedriver.exe
+10/23/2025 05:27:28 PM: DEBUG: Started executable: `C:\driver\chromedriver-win64\chromedriver.exe` in a child process with pid: 8164 using 0 to output -3
+10/23/2025 05:27:28 PM: DEBUG: POST http://localhost:57163/session {'capabilities': {'firstMatch': [{}], 'alwaysMatch': {'browserName': 'chrome', 'pageLoadStrategy': <PageLoadStrategy.normal: 'normal'>, 'goog:chromeOptions': {'extensions': [], 'args': []}}}}
+10/23/2025 05:27:28 PM: DEBUG: Starting new HTTP connection (1): localhost:57163
+10/23/2025 05:27:29 PM: DEBUG: http://localhost:57163 "POST /session HTTP/1.1" 200 0
+10/23/2025 05:27:29 PM: DEBUG: Remote response: status=200 | data={"value":{"capabilities":{"acceptInsecureCerts":false,"browserName":"chrome","browserVersion":"141.0.7390.67","chrome":{"chromedriverVersion":"141.0.7390.65 (b2ec783d2b51a396804a4e3e33f6586be09a4e2d-refs/branch-heads/7390@{#2172})","userDataDir":"C:\\Users\\Asus\\AppData\\Local\\Temp\\scoped_dir8164_15708004"},"fedcm:accounts":true,"goog:chromeOptions":{"debuggerAddress":"localhost:57166"},"networkConnectionEnabled":false,"pageLoadStrategy":"normal","platformName":"windows","proxy":{},"setWindowRect":true,"strictFileInteractability":false,"timeouts":{"implicit":0,"pageLoad":300000,"script":30000},"unhandledPromptBehavior":"dismiss and notify","webauthn:extension:credBlob":true,"webauthn:extension:largeBlob":true,"webauthn:extension:minPinLength":true,"webauthn:extension:prf":true,"webauthn:virtualAuthenticators":true},"sessionId":"91d8731d6fb9c565d4b67c0e81a14602"}} | headers=HTTPHeaderDict({'Content-Length': '878', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:27:29 PM: DEBUG: Finished Request
+10/23/2025 05:27:29 PM: DEBUG: POST http://localhost:57163/session/91d8731d6fb9c565d4b67c0e81a14602/url {'url': 'https://tutorialsninja.com/demo/'}
+10/23/2025 05:27:30 PM: DEBUG: http://localhost:57163 "POST /session/91d8731d6fb9c565d4b67c0e81a14602/url HTTP/1.1" 200 0
+10/23/2025 05:27:30 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:27:30 PM: DEBUG: Finished Request
+10/23/2025 05:27:30 PM: DEBUG: POST http://localhost:57163/session/91d8731d6fb9c565d4b67c0e81a14602/window/maximize {}
+10/23/2025 05:27:30 PM: DEBUG: http://localhost:57163 "POST /session/91d8731d6fb9c565d4b67c0e81a14602/window/maximize HTTP/1.1" 200 0
+10/23/2025 05:27:30 PM: DEBUG: Remote response: status=200 | data={"value":{"height":928,"width":1552,"x":-8,"y":-8}} | headers=HTTPHeaderDict({'Content-Length': '51', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:27:30 PM: DEBUG: Finished Request
+10/23/2025 05:27:30 PM: DEBUG: POST http://localhost:57163/session/91d8731d6fb9c565d4b67c0e81a14602/timeouts {'implicit': 10000}
+10/23/2025 05:27:30 PM: DEBUG: http://localhost:57163 "POST /session/91d8731d6fb9c565d4b67c0e81a14602/timeouts HTTP/1.1" 200 0
+10/23/2025 05:27:30 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:27:30 PM: DEBUG: Finished Request
+10/23/2025 05:27:30 PM: INFO: **** test_001_AccountRegistration started *** 
+10/23/2025 05:27:30 PM: DEBUG: POST http://localhost:57163/session/91d8731d6fb9c565d4b67c0e81a14602/element {'using': 'xpath', 'value': "//span[text() ='My Account']"}
+10/23/2025 05:27:30 PM: DEBUG: http://localhost:57163 "POST /session/91d8731d6fb9c565d4b67c0e81a14602/element HTTP/1.1" 200 0
+10/23/2025 05:27:30 PM: DEBUG: Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.A5A12D7BAED7D1A865873A3FD9262EE8.d.51E6D7FD6FC031C027D07391053314DB.e.4"}} | headers=HTTPHeaderDict({'Content-Length': '125', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:27:30 PM: DEBUG: Finished Request
+10/23/2025 05:27:30 PM: DEBUG: POST http://localhost:57163/session/91d8731d6fb9c565d4b67c0e81a14602/element/f.A5A12D7BAED7D1A865873A3FD9262EE8.d.51E6D7FD6FC031C027D07391053314DB.e.4/click {}
+10/23/2025 05:27:31 PM: DEBUG: http://localhost:57163 "POST /session/91d8731d6fb9c565d4b67c0e81a14602/element/f.A5A12D7BAED7D1A865873A3FD9262EE8.d.51E6D7FD6FC031C027D07391053314DB.e.4/click HTTP/1.1" 200 0
+10/23/2025 05:27:31 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:27:31 PM: DEBUG: Finished Request
+10/23/2025 05:27:31 PM: DEBUG: POST http://localhost:57163/session/91d8731d6fb9c565d4b67c0e81a14602/element {'using': 'xpath', 'value': "//a[text() ='Register']"}
+10/23/2025 05:27:31 PM: DEBUG: http://localhost:57163 "POST /session/91d8731d6fb9c565d4b67c0e81a14602/element HTTP/1.1" 200 0
+10/23/2025 05:27:31 PM: DEBUG: Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.A5A12D7BAED7D1A865873A3FD9262EE8.d.51E6D7FD6FC031C027D07391053314DB.e.79"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:27:31 PM: DEBUG: Finished Request
+10/23/2025 05:27:31 PM: DEBUG: POST http://localhost:57163/session/91d8731d6fb9c565d4b67c0e81a14602/element/f.A5A12D7BAED7D1A865873A3FD9262EE8.d.51E6D7FD6FC031C027D07391053314DB.e.79/click {}
+10/23/2025 05:27:31 PM: DEBUG: http://localhost:57163 "POST /session/91d8731d6fb9c565d4b67c0e81a14602/element/f.A5A12D7BAED7D1A865873A3FD9262EE8.d.51E6D7FD6FC031C027D07391053314DB.e.79/click HTTP/1.1" 200 0
+10/23/2025 05:27:31 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:27:31 PM: DEBUG: Finished Request
+10/23/2025 05:27:31 PM: INFO: Enter details
+10/23/2025 05:27:31 PM: DEBUG: POST http://localhost:57163/session/91d8731d6fb9c565d4b67c0e81a14602/element {'using': 'xpath', 'value': "//input[@name='firstname']"}
+10/23/2025 05:27:31 PM: DEBUG: http://localhost:57163 "POST /session/91d8731d6fb9c565d4b67c0e81a14602/element HTTP/1.1" 200 0
+10/23/2025 05:27:31 PM: DEBUG: Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.A5A12D7BAED7D1A865873A3FD9262EE8.d.E0C1E46B987BFEB44C5A497A8057866B.e.86"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:27:31 PM: DEBUG: Finished Request
+10/23/2025 05:27:31 PM: DEBUG: POST http://localhost:57163/session/91d8731d6fb9c565d4b67c0e81a14602/element/f.A5A12D7BAED7D1A865873A3FD9262EE8.d.E0C1E46B987BFEB44C5A497A8057866B.e.86/clear {}
+10/23/2025 05:27:31 PM: DEBUG: http://localhost:57163 "POST /session/91d8731d6fb9c565d4b67c0e81a14602/element/f.A5A12D7BAED7D1A865873A3FD9262EE8.d.E0C1E46B987BFEB44C5A497A8057866B.e.86/clear HTTP/1.1" 200 0
+10/23/2025 05:27:31 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:27:31 PM: DEBUG: Finished Request
+10/23/2025 05:27:31 PM: DEBUG: POST http://localhost:57163/session/91d8731d6fb9c565d4b67c0e81a14602/element/f.A5A12D7BAED7D1A865873A3FD9262EE8.d.E0C1E46B987BFEB44C5A497A8057866B.e.86/value {'text': 'John', 'value': ['J', 'o', 'h', 'n']}
+10/23/2025 05:27:31 PM: DEBUG: http://localhost:57163 "POST /session/91d8731d6fb9c565d4b67c0e81a14602/element/f.A5A12D7BAED7D1A865873A3FD9262EE8.d.E0C1E46B987BFEB44C5A497A8057866B.e.86/value HTTP/1.1" 200 0
+10/23/2025 05:27:31 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:27:31 PM: DEBUG: Finished Request
+10/23/2025 05:27:31 PM: DEBUG: POST http://localhost:57163/session/91d8731d6fb9c565d4b67c0e81a14602/element {'using': 'xpath', 'value': "//input[@name='lastname']"}
+10/23/2025 05:27:31 PM: DEBUG: http://localhost:57163 "POST /session/91d8731d6fb9c565d4b67c0e81a14602/element HTTP/1.1" 200 0
+10/23/2025 05:27:31 PM: DEBUG: Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.A5A12D7BAED7D1A865873A3FD9262EE8.d.E0C1E46B987BFEB44C5A497A8057866B.e.87"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:27:31 PM: DEBUG: Finished Request
+10/23/2025 05:27:31 PM: DEBUG: POST http://localhost:57163/session/91d8731d6fb9c565d4b67c0e81a14602/element/f.A5A12D7BAED7D1A865873A3FD9262EE8.d.E0C1E46B987BFEB44C5A497A8057866B.e.87/clear {}
+10/23/2025 05:27:31 PM: DEBUG: http://localhost:57163 "POST /session/91d8731d6fb9c565d4b67c0e81a14602/element/f.A5A12D7BAED7D1A865873A3FD9262EE8.d.E0C1E46B987BFEB44C5A497A8057866B.e.87/clear HTTP/1.1" 200 0
+10/23/2025 05:27:31 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:27:31 PM: DEBUG: Finished Request
+10/23/2025 05:27:31 PM: DEBUG: POST http://localhost:57163/session/91d8731d6fb9c565d4b67c0e81a14602/element/f.A5A12D7BAED7D1A865873A3FD9262EE8.d.E0C1E46B987BFEB44C5A497A8057866B.e.87/value {'text': 'Doe', 'value': ['D', 'o', 'e']}
+10/23/2025 05:27:31 PM: DEBUG: http://localhost:57163 "POST /session/91d8731d6fb9c565d4b67c0e81a14602/element/f.A5A12D7BAED7D1A865873A3FD9262EE8.d.E0C1E46B987BFEB44C5A497A8057866B.e.87/value HTTP/1.1" 200 0
+10/23/2025 05:27:31 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:27:31 PM: DEBUG: Finished Request
+10/23/2025 05:27:31 PM: DEBUG: POST http://localhost:57163/session/91d8731d6fb9c565d4b67c0e81a14602/element {'using': 'xpath', 'value': "//input[@name='email']"}
+10/23/2025 05:27:31 PM: DEBUG: http://localhost:57163 "POST /session/91d8731d6fb9c565d4b67c0e81a14602/element HTTP/1.1" 200 0
+10/23/2025 05:27:31 PM: DEBUG: Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.A5A12D7BAED7D1A865873A3FD9262EE8.d.E0C1E46B987BFEB44C5A497A8057866B.e.88"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:27:31 PM: DEBUG: Finished Request
+10/23/2025 05:27:31 PM: DEBUG: POST http://localhost:57163/session/91d8731d6fb9c565d4b67c0e81a14602/element/f.A5A12D7BAED7D1A865873A3FD9262EE8.d.E0C1E46B987BFEB44C5A497A8057866B.e.88/clear {}
+10/23/2025 05:27:31 PM: DEBUG: http://localhost:57163 "POST /session/91d8731d6fb9c565d4b67c0e81a14602/element/f.A5A12D7BAED7D1A865873A3FD9262EE8.d.E0C1E46B987BFEB44C5A497A8057866B.e.88/clear HTTP/1.1" 200 0
+10/23/2025 05:27:31 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:27:31 PM: DEBUG: Finished Request
+10/23/2025 05:27:31 PM: DEBUG: POST http://localhost:57163/session/91d8731d6fb9c565d4b67c0e81a14602/element/f.A5A12D7BAED7D1A865873A3FD9262EE8.d.E0C1E46B987BFEB44C5A497A8057866B.e.88/value {'text': 'zmcim@gmail.com', 'value': ['z', 'm', 'c', 'i', 'm', '@', 'g', 'm', 'a', 'i', 'l', '.', 'c', 'o', 'm']}
+10/23/2025 05:27:31 PM: DEBUG: http://localhost:57163 "POST /session/91d8731d6fb9c565d4b67c0e81a14602/element/f.A5A12D7BAED7D1A865873A3FD9262EE8.d.E0C1E46B987BFEB44C5A497A8057866B.e.88/value HTTP/1.1" 200 0
+10/23/2025 05:27:31 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:27:31 PM: DEBUG: Finished Request
+10/23/2025 05:27:31 PM: DEBUG: POST http://localhost:57163/session/91d8731d6fb9c565d4b67c0e81a14602/element {'using': 'xpath', 'value': "//input[@name='telephone']"}
+10/23/2025 05:27:31 PM: DEBUG: http://localhost:57163 "POST /session/91d8731d6fb9c565d4b67c0e81a14602/element HTTP/1.1" 200 0
+10/23/2025 05:27:31 PM: DEBUG: Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.A5A12D7BAED7D1A865873A3FD9262EE8.d.E0C1E46B987BFEB44C5A497A8057866B.e.89"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:27:31 PM: DEBUG: Finished Request
+10/23/2025 05:27:31 PM: DEBUG: POST http://localhost:57163/session/91d8731d6fb9c565d4b67c0e81a14602/element/f.A5A12D7BAED7D1A865873A3FD9262EE8.d.E0C1E46B987BFEB44C5A497A8057866B.e.89/clear {}
+10/23/2025 05:27:32 PM: DEBUG: http://localhost:57163 "POST /session/91d8731d6fb9c565d4b67c0e81a14602/element/f.A5A12D7BAED7D1A865873A3FD9262EE8.d.E0C1E46B987BFEB44C5A497A8057866B.e.89/clear HTTP/1.1" 200 0
+10/23/2025 05:27:32 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:27:32 PM: DEBUG: Finished Request
+10/23/2025 05:27:32 PM: DEBUG: POST http://localhost:57163/session/91d8731d6fb9c565d4b67c0e81a14602/element/f.A5A12D7BAED7D1A865873A3FD9262EE8.d.E0C1E46B987BFEB44C5A497A8057866B.e.89/value {'text': '12133344', 'value': ['1', '2', '1', '3', '3', '3', '4', '4']}
+10/23/2025 05:27:32 PM: DEBUG: http://localhost:57163 "POST /session/91d8731d6fb9c565d4b67c0e81a14602/element/f.A5A12D7BAED7D1A865873A3FD9262EE8.d.E0C1E46B987BFEB44C5A497A8057866B.e.89/value HTTP/1.1" 200 0
+10/23/2025 05:27:32 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:27:32 PM: DEBUG: Finished Request
+10/23/2025 05:27:32 PM: DEBUG: POST http://localhost:57163/session/91d8731d6fb9c565d4b67c0e81a14602/element {'using': 'xpath', 'value': "//input[@name='password']"}
+10/23/2025 05:27:32 PM: DEBUG: http://localhost:57163 "POST /session/91d8731d6fb9c565d4b67c0e81a14602/element HTTP/1.1" 200 0
+10/23/2025 05:27:32 PM: DEBUG: Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.A5A12D7BAED7D1A865873A3FD9262EE8.d.E0C1E46B987BFEB44C5A497A8057866B.e.90"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:27:32 PM: DEBUG: Finished Request
+10/23/2025 05:27:32 PM: DEBUG: POST http://localhost:57163/session/91d8731d6fb9c565d4b67c0e81a14602/element/f.A5A12D7BAED7D1A865873A3FD9262EE8.d.E0C1E46B987BFEB44C5A497A8057866B.e.90/clear {}
+10/23/2025 05:27:32 PM: DEBUG: http://localhost:57163 "POST /session/91d8731d6fb9c565d4b67c0e81a14602/element/f.A5A12D7BAED7D1A865873A3FD9262EE8.d.E0C1E46B987BFEB44C5A497A8057866B.e.90/clear HTTP/1.1" 200 0
+10/23/2025 05:27:32 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:27:32 PM: DEBUG: Finished Request
+10/23/2025 05:27:32 PM: DEBUG: POST http://localhost:57163/session/91d8731d6fb9c565d4b67c0e81a14602/element/f.A5A12D7BAED7D1A865873A3FD9262EE8.d.E0C1E46B987BFEB44C5A497A8057866B.e.90/value {'text': '12345', 'value': ['1', '2', '3', '4', '5']}
+10/23/2025 05:27:32 PM: DEBUG: http://localhost:57163 "POST /session/91d8731d6fb9c565d4b67c0e81a14602/element/f.A5A12D7BAED7D1A865873A3FD9262EE8.d.E0C1E46B987BFEB44C5A497A8057866B.e.90/value HTTP/1.1" 200 0
+10/23/2025 05:27:32 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:27:32 PM: DEBUG: Finished Request
+10/23/2025 05:27:32 PM: DEBUG: POST http://localhost:57163/session/91d8731d6fb9c565d4b67c0e81a14602/element {'using': 'xpath', 'value': "//input[@name='confirm']"}
+10/23/2025 05:27:32 PM: DEBUG: http://localhost:57163 "POST /session/91d8731d6fb9c565d4b67c0e81a14602/element HTTP/1.1" 200 0
+10/23/2025 05:27:32 PM: DEBUG: Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.A5A12D7BAED7D1A865873A3FD9262EE8.d.E0C1E46B987BFEB44C5A497A8057866B.e.91"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:27:32 PM: DEBUG: Finished Request
+10/23/2025 05:27:32 PM: DEBUG: POST http://localhost:57163/session/91d8731d6fb9c565d4b67c0e81a14602/element/f.A5A12D7BAED7D1A865873A3FD9262EE8.d.E0C1E46B987BFEB44C5A497A8057866B.e.91/clear {}
+10/23/2025 05:27:32 PM: DEBUG: http://localhost:57163 "POST /session/91d8731d6fb9c565d4b67c0e81a14602/element/f.A5A12D7BAED7D1A865873A3FD9262EE8.d.E0C1E46B987BFEB44C5A497A8057866B.e.91/clear HTTP/1.1" 200 0
+10/23/2025 05:27:32 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:27:32 PM: DEBUG: Finished Request
+10/23/2025 05:27:32 PM: DEBUG: POST http://localhost:57163/session/91d8731d6fb9c565d4b67c0e81a14602/element/f.A5A12D7BAED7D1A865873A3FD9262EE8.d.E0C1E46B987BFEB44C5A497A8057866B.e.91/value {'text': '12345', 'value': ['1', '2', '3', '4', '5']}
+10/23/2025 05:27:32 PM: DEBUG: http://localhost:57163 "POST /session/91d8731d6fb9c565d4b67c0e81a14602/element/f.A5A12D7BAED7D1A865873A3FD9262EE8.d.E0C1E46B987BFEB44C5A497A8057866B.e.91/value HTTP/1.1" 200 0
+10/23/2025 05:27:32 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:27:32 PM: DEBUG: Finished Request
+10/23/2025 05:27:32 PM: DEBUG: POST http://localhost:57163/session/91d8731d6fb9c565d4b67c0e81a14602/element {'using': 'xpath', 'value': "//label[text()='Yes']"}
+10/23/2025 05:27:32 PM: DEBUG: http://localhost:57163 "POST /session/91d8731d6fb9c565d4b67c0e81a14602/element HTTP/1.1" 200 0
+10/23/2025 05:27:32 PM: DEBUG: Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.A5A12D7BAED7D1A865873A3FD9262EE8.d.E0C1E46B987BFEB44C5A497A8057866B.e.115"}} | headers=HTTPHeaderDict({'Content-Length': '127', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:27:32 PM: DEBUG: Finished Request
+10/23/2025 05:27:32 PM: DEBUG: POST http://localhost:57163/session/91d8731d6fb9c565d4b67c0e81a14602/element/f.A5A12D7BAED7D1A865873A3FD9262EE8.d.E0C1E46B987BFEB44C5A497A8057866B.e.115/click {}
+10/23/2025 05:27:32 PM: DEBUG: http://localhost:57163 "POST /session/91d8731d6fb9c565d4b67c0e81a14602/element/f.A5A12D7BAED7D1A865873A3FD9262EE8.d.E0C1E46B987BFEB44C5A497A8057866B.e.115/click HTTP/1.1" 200 0
+10/23/2025 05:27:32 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:27:32 PM: DEBUG: Finished Request
+10/23/2025 05:27:32 PM: DEBUG: POST http://localhost:57163/session/91d8731d6fb9c565d4b67c0e81a14602/element {'using': 'xpath', 'value': "//input[@name='agree']"}
+10/23/2025 05:27:32 PM: DEBUG: http://localhost:57163 "POST /session/91d8731d6fb9c565d4b67c0e81a14602/element HTTP/1.1" 200 0
+10/23/2025 05:27:32 PM: DEBUG: Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.A5A12D7BAED7D1A865873A3FD9262EE8.d.E0C1E46B987BFEB44C5A497A8057866B.e.94"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:27:32 PM: DEBUG: Finished Request
+10/23/2025 05:27:32 PM: DEBUG: POST http://localhost:57163/session/91d8731d6fb9c565d4b67c0e81a14602/element/f.A5A12D7BAED7D1A865873A3FD9262EE8.d.E0C1E46B987BFEB44C5A497A8057866B.e.94/click {}
+10/23/2025 05:27:32 PM: DEBUG: http://localhost:57163 "POST /session/91d8731d6fb9c565d4b67c0e81a14602/element/f.A5A12D7BAED7D1A865873A3FD9262EE8.d.E0C1E46B987BFEB44C5A497A8057866B.e.94/click HTTP/1.1" 200 0
+10/23/2025 05:27:32 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:27:32 PM: DEBUG: Finished Request
+10/23/2025 05:27:32 PM: INFO: click on continue
+10/23/2025 05:27:32 PM: DEBUG: POST http://localhost:57163/session/91d8731d6fb9c565d4b67c0e81a14602/element {'using': 'xpath', 'value': "//input[@type='submit']"}
+10/23/2025 05:27:32 PM: DEBUG: http://localhost:57163 "POST /session/91d8731d6fb9c565d4b67c0e81a14602/element HTTP/1.1" 200 0
+10/23/2025 05:27:32 PM: DEBUG: Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.A5A12D7BAED7D1A865873A3FD9262EE8.d.E0C1E46B987BFEB44C5A497A8057866B.e.107"}} | headers=HTTPHeaderDict({'Content-Length': '127', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:27:32 PM: DEBUG: Finished Request
+10/23/2025 05:27:32 PM: DEBUG: POST http://localhost:57163/session/91d8731d6fb9c565d4b67c0e81a14602/element/f.A5A12D7BAED7D1A865873A3FD9262EE8.d.E0C1E46B987BFEB44C5A497A8057866B.e.107/click {}
+10/23/2025 05:27:33 PM: DEBUG: http://localhost:57163 "POST /session/91d8731d6fb9c565d4b67c0e81a14602/element/f.A5A12D7BAED7D1A865873A3FD9262EE8.d.E0C1E46B987BFEB44C5A497A8057866B.e.107/click HTTP/1.1" 200 0
+10/23/2025 05:27:33 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:27:33 PM: DEBUG: Finished Request
+10/23/2025 05:27:37 PM: DEBUG: POST http://localhost:57163/session/91d8731d6fb9c565d4b67c0e81a14602/element {'using': 'xpath', 'value': "//h1[normalize-space()='Your Account Has Been Created!']"}
+10/23/2025 05:27:37 PM: DEBUG: http://localhost:57163 "POST /session/91d8731d6fb9c565d4b67c0e81a14602/element HTTP/1.1" 200 0
+10/23/2025 05:27:37 PM: DEBUG: Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.A5A12D7BAED7D1A865873A3FD9262EE8.d.9327773B3E476AD326DBA1DC99A07ED7.e.124"}} | headers=HTTPHeaderDict({'Content-Length': '127', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:27:37 PM: DEBUG: Finished Request
+10/23/2025 05:27:37 PM: DEBUG: GET http://localhost:57163/session/91d8731d6fb9c565d4b67c0e81a14602/element/f.A5A12D7BAED7D1A865873A3FD9262EE8.d.9327773B3E476AD326DBA1DC99A07ED7.e.124/text {}
+10/23/2025 05:27:37 PM: DEBUG: http://localhost:57163 "GET /session/91d8731d6fb9c565d4b67c0e81a14602/element/f.A5A12D7BAED7D1A865873A3FD9262EE8.d.9327773B3E476AD326DBA1DC99A07ED7.e.124/text HTTP/1.1" 200 0
+10/23/2025 05:27:37 PM: DEBUG: Remote response: status=200 | data={"value":"Your Account Has Been Created!"} | headers=HTTPHeaderDict({'Content-Length': '42', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:27:37 PM: DEBUG: Finished Request
+10/23/2025 05:27:37 PM: DEBUG: DELETE http://localhost:57163/session/91d8731d6fb9c565d4b67c0e81a14602/window {}
+10/23/2025 05:27:37 PM: DEBUG: http://localhost:57163 "DELETE /session/91d8731d6fb9c565d4b67c0e81a14602/window HTTP/1.1" 200 0
+10/23/2025 05:27:37 PM: DEBUG: Remote response: status=200 | data={"value":[]} | headers=HTTPHeaderDict({'Content-Length': '12', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/23/2025 05:27:37 PM: DEBUG: Finished Request
+10/23/2025 05:27:37 PM: INFO: test_tc_001__AccountRegistration finished
+10/24/2025 12:13:48 PM: DEBUG: Skipping Selenium Manager; path to chrome driver specified in Service class: C:\driver\chromedriver-win64\chromedriver.exe
+10/24/2025 12:13:48 PM: DEBUG: Started executable: `C:\driver\chromedriver-win64\chromedriver.exe` in a child process with pid: 24196 using 0 to output -3
+10/24/2025 12:13:49 PM: DEBUG: POST http://localhost:63038/session {'capabilities': {'firstMatch': [{}], 'alwaysMatch': {'browserName': 'chrome', 'pageLoadStrategy': <PageLoadStrategy.normal: 'normal'>, 'goog:chromeOptions': {'extensions': [], 'args': []}}}}
+10/24/2025 12:13:49 PM: DEBUG: Starting new HTTP connection (1): localhost:63038
+10/24/2025 12:13:50 PM: DEBUG: http://localhost:63038 "POST /session HTTP/1.1" 200 0
+10/24/2025 12:13:50 PM: DEBUG: Remote response: status=200 | data={"value":{"capabilities":{"acceptInsecureCerts":false,"browserName":"chrome","browserVersion":"141.0.7390.67","chrome":{"chromedriverVersion":"141.0.7390.65 (b2ec783d2b51a396804a4e3e33f6586be09a4e2d-refs/branch-heads/7390@{#2172})","userDataDir":"C:\\Users\\Asus\\AppData\\Local\\Temp\\scoped_dir24196_118242534"},"fedcm:accounts":true,"goog:chromeOptions":{"debuggerAddress":"localhost:63041"},"networkConnectionEnabled":false,"pageLoadStrategy":"normal","platformName":"windows","proxy":{},"setWindowRect":true,"strictFileInteractability":false,"timeouts":{"implicit":0,"pageLoad":300000,"script":30000},"unhandledPromptBehavior":"dismiss and notify","webauthn:extension:credBlob":true,"webauthn:extension:largeBlob":true,"webauthn:extension:minPinLength":true,"webauthn:extension:prf":true,"webauthn:virtualAuthenticators":true},"sessionId":"80d16b41e45912973ef2b18325dda8fe"}} | headers=HTTPHeaderDict({'Content-Length': '880', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/24/2025 12:13:50 PM: DEBUG: Finished Request
+10/24/2025 12:13:50 PM: DEBUG: POST http://localhost:63038/session/80d16b41e45912973ef2b18325dda8fe/url {'url': 'https://tutorialsninja.com/demo/'}
+10/24/2025 12:13:51 PM: DEBUG: http://localhost:63038 "POST /session/80d16b41e45912973ef2b18325dda8fe/url HTTP/1.1" 200 0
+10/24/2025 12:13:51 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/24/2025 12:13:51 PM: DEBUG: Finished Request
+10/24/2025 12:13:51 PM: DEBUG: POST http://localhost:63038/session/80d16b41e45912973ef2b18325dda8fe/window/maximize {}
+10/24/2025 12:13:51 PM: DEBUG: http://localhost:63038 "POST /session/80d16b41e45912973ef2b18325dda8fe/window/maximize HTTP/1.1" 200 0
+10/24/2025 12:13:51 PM: DEBUG: Remote response: status=200 | data={"value":{"height":928,"width":1552,"x":-8,"y":-8}} | headers=HTTPHeaderDict({'Content-Length': '51', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/24/2025 12:13:51 PM: DEBUG: Finished Request
+10/24/2025 12:13:51 PM: DEBUG: POST http://localhost:63038/session/80d16b41e45912973ef2b18325dda8fe/timeouts {'implicit': 10000}
+10/24/2025 12:13:51 PM: DEBUG: http://localhost:63038 "POST /session/80d16b41e45912973ef2b18325dda8fe/timeouts HTTP/1.1" 200 0
+10/24/2025 12:13:51 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/24/2025 12:13:51 PM: DEBUG: Finished Request
+10/24/2025 12:13:51 PM: INFO: **** test_001_AccountRegistration started *** 
+10/24/2025 12:13:51 PM: DEBUG: POST http://localhost:63038/session/80d16b41e45912973ef2b18325dda8fe/element {'using': 'xpath', 'value': "//span[text() ='My Account']"}
+10/24/2025 12:13:51 PM: DEBUG: http://localhost:63038 "POST /session/80d16b41e45912973ef2b18325dda8fe/element HTTP/1.1" 200 0
+10/24/2025 12:13:51 PM: DEBUG: Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.D43AEFA3BBFBA83F44BCB23B3E12F11C.d.F29FE27D1C7F49F9E2EA462028561759.e.51"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/24/2025 12:13:51 PM: DEBUG: Finished Request
+10/24/2025 12:13:51 PM: DEBUG: POST http://localhost:63038/session/80d16b41e45912973ef2b18325dda8fe/element/f.D43AEFA3BBFBA83F44BCB23B3E12F11C.d.F29FE27D1C7F49F9E2EA462028561759.e.51/click {}
+10/24/2025 12:13:52 PM: DEBUG: http://localhost:63038 "POST /session/80d16b41e45912973ef2b18325dda8fe/element/f.D43AEFA3BBFBA83F44BCB23B3E12F11C.d.F29FE27D1C7F49F9E2EA462028561759.e.51/click HTTP/1.1" 200 0
+10/24/2025 12:13:52 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/24/2025 12:13:52 PM: DEBUG: Finished Request
+10/24/2025 12:13:52 PM: DEBUG: POST http://localhost:63038/session/80d16b41e45912973ef2b18325dda8fe/element {'using': 'xpath', 'value': "//a[text() ='Register']"}
+10/24/2025 12:13:52 PM: DEBUG: http://localhost:63038 "POST /session/80d16b41e45912973ef2b18325dda8fe/element HTTP/1.1" 200 0
+10/24/2025 12:13:52 PM: DEBUG: Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.D43AEFA3BBFBA83F44BCB23B3E12F11C.d.F29FE27D1C7F49F9E2EA462028561759.e.79"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/24/2025 12:13:52 PM: DEBUG: Finished Request
+10/24/2025 12:13:52 PM: DEBUG: POST http://localhost:63038/session/80d16b41e45912973ef2b18325dda8fe/element/f.D43AEFA3BBFBA83F44BCB23B3E12F11C.d.F29FE27D1C7F49F9E2EA462028561759.e.79/click {}
+10/24/2025 12:13:52 PM: DEBUG: http://localhost:63038 "POST /session/80d16b41e45912973ef2b18325dda8fe/element/f.D43AEFA3BBFBA83F44BCB23B3E12F11C.d.F29FE27D1C7F49F9E2EA462028561759.e.79/click HTTP/1.1" 200 0
+10/24/2025 12:13:52 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/24/2025 12:13:52 PM: DEBUG: Finished Request
+10/24/2025 12:13:52 PM: INFO: Enter details
+10/24/2025 12:13:52 PM: DEBUG: POST http://localhost:63038/session/80d16b41e45912973ef2b18325dda8fe/element {'using': 'xpath', 'value': "//input[@name='firstname']"}
+10/24/2025 12:13:52 PM: DEBUG: http://localhost:63038 "POST /session/80d16b41e45912973ef2b18325dda8fe/element HTTP/1.1" 200 0
+10/24/2025 12:13:52 PM: DEBUG: Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.D43AEFA3BBFBA83F44BCB23B3E12F11C.d.37312E510ACA678E329186CCF48B52FA.e.84"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/24/2025 12:13:52 PM: DEBUG: Finished Request
+10/24/2025 12:13:52 PM: DEBUG: POST http://localhost:63038/session/80d16b41e45912973ef2b18325dda8fe/element/f.D43AEFA3BBFBA83F44BCB23B3E12F11C.d.37312E510ACA678E329186CCF48B52FA.e.84/clear {}
+10/24/2025 12:13:52 PM: DEBUG: http://localhost:63038 "POST /session/80d16b41e45912973ef2b18325dda8fe/element/f.D43AEFA3BBFBA83F44BCB23B3E12F11C.d.37312E510ACA678E329186CCF48B52FA.e.84/clear HTTP/1.1" 200 0
+10/24/2025 12:13:52 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/24/2025 12:13:52 PM: DEBUG: Finished Request
+10/24/2025 12:13:52 PM: DEBUG: POST http://localhost:63038/session/80d16b41e45912973ef2b18325dda8fe/element/f.D43AEFA3BBFBA83F44BCB23B3E12F11C.d.37312E510ACA678E329186CCF48B52FA.e.84/value {'text': 'John', 'value': ['J', 'o', 'h', 'n']}
+10/24/2025 12:13:52 PM: DEBUG: http://localhost:63038 "POST /session/80d16b41e45912973ef2b18325dda8fe/element/f.D43AEFA3BBFBA83F44BCB23B3E12F11C.d.37312E510ACA678E329186CCF48B52FA.e.84/value HTTP/1.1" 200 0
+10/24/2025 12:13:52 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/24/2025 12:13:52 PM: DEBUG: Finished Request
+10/24/2025 12:13:52 PM: DEBUG: POST http://localhost:63038/session/80d16b41e45912973ef2b18325dda8fe/element {'using': 'xpath', 'value': "//input[@name='lastname']"}
+10/24/2025 12:13:52 PM: DEBUG: http://localhost:63038 "POST /session/80d16b41e45912973ef2b18325dda8fe/element HTTP/1.1" 200 0
+10/24/2025 12:13:52 PM: DEBUG: Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.D43AEFA3BBFBA83F44BCB23B3E12F11C.d.37312E510ACA678E329186CCF48B52FA.e.85"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/24/2025 12:13:52 PM: DEBUG: Finished Request
+10/24/2025 12:13:52 PM: DEBUG: POST http://localhost:63038/session/80d16b41e45912973ef2b18325dda8fe/element/f.D43AEFA3BBFBA83F44BCB23B3E12F11C.d.37312E510ACA678E329186CCF48B52FA.e.85/clear {}
+10/24/2025 12:13:53 PM: DEBUG: http://localhost:63038 "POST /session/80d16b41e45912973ef2b18325dda8fe/element/f.D43AEFA3BBFBA83F44BCB23B3E12F11C.d.37312E510ACA678E329186CCF48B52FA.e.85/clear HTTP/1.1" 200 0
+10/24/2025 12:13:53 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/24/2025 12:13:53 PM: DEBUG: Finished Request
+10/24/2025 12:13:53 PM: DEBUG: POST http://localhost:63038/session/80d16b41e45912973ef2b18325dda8fe/element/f.D43AEFA3BBFBA83F44BCB23B3E12F11C.d.37312E510ACA678E329186CCF48B52FA.e.85/value {'text': 'Doe', 'value': ['D', 'o', 'e']}
+10/24/2025 12:13:53 PM: DEBUG: http://localhost:63038 "POST /session/80d16b41e45912973ef2b18325dda8fe/element/f.D43AEFA3BBFBA83F44BCB23B3E12F11C.d.37312E510ACA678E329186CCF48B52FA.e.85/value HTTP/1.1" 200 0
+10/24/2025 12:13:53 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/24/2025 12:13:53 PM: DEBUG: Finished Request
+10/24/2025 12:13:53 PM: DEBUG: POST http://localhost:63038/session/80d16b41e45912973ef2b18325dda8fe/element {'using': 'xpath', 'value': "//input[@name='email']"}
+10/24/2025 12:13:53 PM: DEBUG: http://localhost:63038 "POST /session/80d16b41e45912973ef2b18325dda8fe/element HTTP/1.1" 200 0
+10/24/2025 12:13:53 PM: DEBUG: Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.D43AEFA3BBFBA83F44BCB23B3E12F11C.d.37312E510ACA678E329186CCF48B52FA.e.86"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/24/2025 12:13:53 PM: DEBUG: Finished Request
+10/24/2025 12:13:53 PM: DEBUG: POST http://localhost:63038/session/80d16b41e45912973ef2b18325dda8fe/element/f.D43AEFA3BBFBA83F44BCB23B3E12F11C.d.37312E510ACA678E329186CCF48B52FA.e.86/clear {}
+10/24/2025 12:13:53 PM: DEBUG: http://localhost:63038 "POST /session/80d16b41e45912973ef2b18325dda8fe/element/f.D43AEFA3BBFBA83F44BCB23B3E12F11C.d.37312E510ACA678E329186CCF48B52FA.e.86/clear HTTP/1.1" 200 0
+10/24/2025 12:13:53 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/24/2025 12:13:53 PM: DEBUG: Finished Request
+10/24/2025 12:13:53 PM: DEBUG: POST http://localhost:63038/session/80d16b41e45912973ef2b18325dda8fe/element/f.D43AEFA3BBFBA83F44BCB23B3E12F11C.d.37312E510ACA678E329186CCF48B52FA.e.86/value {'text': '04vlt@gmail.com', 'value': ['0', '4', 'v', 'l', 't', '@', 'g', 'm', 'a', 'i', 'l', '.', 'c', 'o', 'm']}
+10/24/2025 12:13:53 PM: DEBUG: http://localhost:63038 "POST /session/80d16b41e45912973ef2b18325dda8fe/element/f.D43AEFA3BBFBA83F44BCB23B3E12F11C.d.37312E510ACA678E329186CCF48B52FA.e.86/value HTTP/1.1" 200 0
+10/24/2025 12:13:53 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/24/2025 12:13:53 PM: DEBUG: Finished Request
+10/24/2025 12:13:53 PM: DEBUG: POST http://localhost:63038/session/80d16b41e45912973ef2b18325dda8fe/element {'using': 'xpath', 'value': "//input[@name='telephone']"}
+10/24/2025 12:13:53 PM: DEBUG: http://localhost:63038 "POST /session/80d16b41e45912973ef2b18325dda8fe/element HTTP/1.1" 200 0
+10/24/2025 12:13:53 PM: DEBUG: Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.D43AEFA3BBFBA83F44BCB23B3E12F11C.d.37312E510ACA678E329186CCF48B52FA.e.87"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/24/2025 12:13:53 PM: DEBUG: Finished Request
+10/24/2025 12:13:53 PM: DEBUG: POST http://localhost:63038/session/80d16b41e45912973ef2b18325dda8fe/element/f.D43AEFA3BBFBA83F44BCB23B3E12F11C.d.37312E510ACA678E329186CCF48B52FA.e.87/clear {}
+10/24/2025 12:13:53 PM: DEBUG: http://localhost:63038 "POST /session/80d16b41e45912973ef2b18325dda8fe/element/f.D43AEFA3BBFBA83F44BCB23B3E12F11C.d.37312E510ACA678E329186CCF48B52FA.e.87/clear HTTP/1.1" 200 0
+10/24/2025 12:13:53 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/24/2025 12:13:53 PM: DEBUG: Finished Request
+10/24/2025 12:13:53 PM: DEBUG: POST http://localhost:63038/session/80d16b41e45912973ef2b18325dda8fe/element/f.D43AEFA3BBFBA83F44BCB23B3E12F11C.d.37312E510ACA678E329186CCF48B52FA.e.87/value {'text': '12133344', 'value': ['1', '2', '1', '3', '3', '3', '4', '4']}
+10/24/2025 12:13:53 PM: DEBUG: http://localhost:63038 "POST /session/80d16b41e45912973ef2b18325dda8fe/element/f.D43AEFA3BBFBA83F44BCB23B3E12F11C.d.37312E510ACA678E329186CCF48B52FA.e.87/value HTTP/1.1" 200 0
+10/24/2025 12:13:53 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/24/2025 12:13:53 PM: DEBUG: Finished Request
+10/24/2025 12:13:53 PM: DEBUG: POST http://localhost:63038/session/80d16b41e45912973ef2b18325dda8fe/element {'using': 'xpath', 'value': "//input[@name='password']"}
+10/24/2025 12:13:53 PM: DEBUG: http://localhost:63038 "POST /session/80d16b41e45912973ef2b18325dda8fe/element HTTP/1.1" 200 0
+10/24/2025 12:13:53 PM: DEBUG: Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.D43AEFA3BBFBA83F44BCB23B3E12F11C.d.37312E510ACA678E329186CCF48B52FA.e.88"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/24/2025 12:13:53 PM: DEBUG: Finished Request
+10/24/2025 12:13:53 PM: DEBUG: POST http://localhost:63038/session/80d16b41e45912973ef2b18325dda8fe/element/f.D43AEFA3BBFBA83F44BCB23B3E12F11C.d.37312E510ACA678E329186CCF48B52FA.e.88/clear {}
+10/24/2025 12:13:53 PM: DEBUG: http://localhost:63038 "POST /session/80d16b41e45912973ef2b18325dda8fe/element/f.D43AEFA3BBFBA83F44BCB23B3E12F11C.d.37312E510ACA678E329186CCF48B52FA.e.88/clear HTTP/1.1" 200 0
+10/24/2025 12:13:53 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/24/2025 12:13:53 PM: DEBUG: Finished Request
+10/24/2025 12:13:53 PM: DEBUG: POST http://localhost:63038/session/80d16b41e45912973ef2b18325dda8fe/element/f.D43AEFA3BBFBA83F44BCB23B3E12F11C.d.37312E510ACA678E329186CCF48B52FA.e.88/value {'text': '12345', 'value': ['1', '2', '3', '4', '5']}
+10/24/2025 12:13:53 PM: DEBUG: http://localhost:63038 "POST /session/80d16b41e45912973ef2b18325dda8fe/element/f.D43AEFA3BBFBA83F44BCB23B3E12F11C.d.37312E510ACA678E329186CCF48B52FA.e.88/value HTTP/1.1" 200 0
+10/24/2025 12:13:53 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/24/2025 12:13:53 PM: DEBUG: Finished Request
+10/24/2025 12:13:53 PM: DEBUG: POST http://localhost:63038/session/80d16b41e45912973ef2b18325dda8fe/element {'using': 'xpath', 'value': "//input[@name='confirm']"}
+10/24/2025 12:13:53 PM: DEBUG: http://localhost:63038 "POST /session/80d16b41e45912973ef2b18325dda8fe/element HTTP/1.1" 200 0
+10/24/2025 12:13:53 PM: DEBUG: Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.D43AEFA3BBFBA83F44BCB23B3E12F11C.d.37312E510ACA678E329186CCF48B52FA.e.89"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/24/2025 12:13:53 PM: DEBUG: Finished Request
+10/24/2025 12:13:53 PM: DEBUG: POST http://localhost:63038/session/80d16b41e45912973ef2b18325dda8fe/element/f.D43AEFA3BBFBA83F44BCB23B3E12F11C.d.37312E510ACA678E329186CCF48B52FA.e.89/clear {}
+10/24/2025 12:13:53 PM: DEBUG: http://localhost:63038 "POST /session/80d16b41e45912973ef2b18325dda8fe/element/f.D43AEFA3BBFBA83F44BCB23B3E12F11C.d.37312E510ACA678E329186CCF48B52FA.e.89/clear HTTP/1.1" 200 0
+10/24/2025 12:13:53 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/24/2025 12:13:53 PM: DEBUG: Finished Request
+10/24/2025 12:13:53 PM: DEBUG: POST http://localhost:63038/session/80d16b41e45912973ef2b18325dda8fe/element/f.D43AEFA3BBFBA83F44BCB23B3E12F11C.d.37312E510ACA678E329186CCF48B52FA.e.89/value {'text': '12345', 'value': ['1', '2', '3', '4', '5']}
+10/24/2025 12:13:53 PM: DEBUG: http://localhost:63038 "POST /session/80d16b41e45912973ef2b18325dda8fe/element/f.D43AEFA3BBFBA83F44BCB23B3E12F11C.d.37312E510ACA678E329186CCF48B52FA.e.89/value HTTP/1.1" 200 0
+10/24/2025 12:13:53 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/24/2025 12:13:53 PM: DEBUG: Finished Request
+10/24/2025 12:13:53 PM: DEBUG: POST http://localhost:63038/session/80d16b41e45912973ef2b18325dda8fe/element {'using': 'xpath', 'value': "//label[text()='Yes']"}
+10/24/2025 12:13:53 PM: DEBUG: http://localhost:63038 "POST /session/80d16b41e45912973ef2b18325dda8fe/element HTTP/1.1" 200 0
+10/24/2025 12:13:53 PM: DEBUG: Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.D43AEFA3BBFBA83F44BCB23B3E12F11C.d.37312E510ACA678E329186CCF48B52FA.e.113"}} | headers=HTTPHeaderDict({'Content-Length': '127', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/24/2025 12:13:53 PM: DEBUG: Finished Request
+10/24/2025 12:13:53 PM: DEBUG: POST http://localhost:63038/session/80d16b41e45912973ef2b18325dda8fe/element/f.D43AEFA3BBFBA83F44BCB23B3E12F11C.d.37312E510ACA678E329186CCF48B52FA.e.113/click {}
+10/24/2025 12:13:53 PM: DEBUG: http://localhost:63038 "POST /session/80d16b41e45912973ef2b18325dda8fe/element/f.D43AEFA3BBFBA83F44BCB23B3E12F11C.d.37312E510ACA678E329186CCF48B52FA.e.113/click HTTP/1.1" 200 0
+10/24/2025 12:13:53 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/24/2025 12:13:53 PM: DEBUG: Finished Request
+10/24/2025 12:13:53 PM: DEBUG: POST http://localhost:63038/session/80d16b41e45912973ef2b18325dda8fe/element {'using': 'xpath', 'value': "//input[@name='agree']"}
+10/24/2025 12:13:53 PM: DEBUG: http://localhost:63038 "POST /session/80d16b41e45912973ef2b18325dda8fe/element HTTP/1.1" 200 0
+10/24/2025 12:13:53 PM: DEBUG: Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.D43AEFA3BBFBA83F44BCB23B3E12F11C.d.37312E510ACA678E329186CCF48B52FA.e.92"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/24/2025 12:13:53 PM: DEBUG: Finished Request
+10/24/2025 12:13:53 PM: DEBUG: POST http://localhost:63038/session/80d16b41e45912973ef2b18325dda8fe/element/f.D43AEFA3BBFBA83F44BCB23B3E12F11C.d.37312E510ACA678E329186CCF48B52FA.e.92/click {}
+10/24/2025 12:13:54 PM: DEBUG: http://localhost:63038 "POST /session/80d16b41e45912973ef2b18325dda8fe/element/f.D43AEFA3BBFBA83F44BCB23B3E12F11C.d.37312E510ACA678E329186CCF48B52FA.e.92/click HTTP/1.1" 200 0
+10/24/2025 12:13:54 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/24/2025 12:13:54 PM: DEBUG: Finished Request
+10/24/2025 12:13:54 PM: INFO: click on continue
+10/24/2025 12:13:54 PM: DEBUG: POST http://localhost:63038/session/80d16b41e45912973ef2b18325dda8fe/element {'using': 'xpath', 'value': "//input[@type='submit']"}
+10/24/2025 12:13:54 PM: DEBUG: http://localhost:63038 "POST /session/80d16b41e45912973ef2b18325dda8fe/element HTTP/1.1" 200 0
+10/24/2025 12:13:54 PM: DEBUG: Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.D43AEFA3BBFBA83F44BCB23B3E12F11C.d.37312E510ACA678E329186CCF48B52FA.e.105"}} | headers=HTTPHeaderDict({'Content-Length': '127', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/24/2025 12:13:54 PM: DEBUG: Finished Request
+10/24/2025 12:13:54 PM: DEBUG: POST http://localhost:63038/session/80d16b41e45912973ef2b18325dda8fe/element/f.D43AEFA3BBFBA83F44BCB23B3E12F11C.d.37312E510ACA678E329186CCF48B52FA.e.105/click {}
+10/24/2025 12:13:54 PM: DEBUG: http://localhost:63038 "POST /session/80d16b41e45912973ef2b18325dda8fe/element/f.D43AEFA3BBFBA83F44BCB23B3E12F11C.d.37312E510ACA678E329186CCF48B52FA.e.105/click HTTP/1.1" 200 0
+10/24/2025 12:13:54 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/24/2025 12:13:54 PM: DEBUG: Finished Request
+10/24/2025 12:13:58 PM: DEBUG: POST http://localhost:63038/session/80d16b41e45912973ef2b18325dda8fe/element {'using': 'xpath', 'value': "//h1[normalize-space()='Your Account Has Been Created!']"}
+10/24/2025 12:13:58 PM: DEBUG: http://localhost:63038 "POST /session/80d16b41e45912973ef2b18325dda8fe/element HTTP/1.1" 200 0
+10/24/2025 12:13:58 PM: DEBUG: Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.D43AEFA3BBFBA83F44BCB23B3E12F11C.d.036AF1004C9938AD36575F7EB4C89C86.e.120"}} | headers=HTTPHeaderDict({'Content-Length': '127', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/24/2025 12:13:58 PM: DEBUG: Finished Request
+10/24/2025 12:13:58 PM: DEBUG: GET http://localhost:63038/session/80d16b41e45912973ef2b18325dda8fe/element/f.D43AEFA3BBFBA83F44BCB23B3E12F11C.d.036AF1004C9938AD36575F7EB4C89C86.e.120/text {}
+10/24/2025 12:13:58 PM: DEBUG: http://localhost:63038 "GET /session/80d16b41e45912973ef2b18325dda8fe/element/f.D43AEFA3BBFBA83F44BCB23B3E12F11C.d.036AF1004C9938AD36575F7EB4C89C86.e.120/text HTTP/1.1" 200 0
+10/24/2025 12:13:58 PM: DEBUG: Remote response: status=200 | data={"value":"Your Account Has Been Created!"} | headers=HTTPHeaderDict({'Content-Length': '42', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/24/2025 12:13:58 PM: DEBUG: Finished Request
+10/24/2025 12:13:58 PM: DEBUG: DELETE http://localhost:63038/session/80d16b41e45912973ef2b18325dda8fe/window {}
+10/24/2025 12:13:59 PM: DEBUG: http://localhost:63038 "DELETE /session/80d16b41e45912973ef2b18325dda8fe/window HTTP/1.1" 200 0
+10/24/2025 12:13:59 PM: DEBUG: Remote response: status=200 | data={"value":[]} | headers=HTTPHeaderDict({'Content-Length': '12', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/24/2025 12:13:59 PM: DEBUG: Finished Request
+10/24/2025 12:13:59 PM: INFO: test_tc_001__AccountRegistration finished
+10/24/2025 04:16:57 PM: DEBUG: Skipping Selenium Manager; path to chrome driver specified in Service class: C:\driver\chromedriver-win64\chromedriver.exe
+10/24/2025 04:16:57 PM: DEBUG: Started executable: `C:\driver\chromedriver-win64\chromedriver.exe` in a child process with pid: 17544 using 0 to output -3
+10/24/2025 04:16:58 PM: DEBUG: POST http://localhost:61456/session {'capabilities': {'firstMatch': [{}], 'alwaysMatch': {'browserName': 'chrome', 'pageLoadStrategy': <PageLoadStrategy.normal: 'normal'>, 'goog:chromeOptions': {'extensions': [], 'args': []}}}}
+10/24/2025 04:16:58 PM: DEBUG: Starting new HTTP connection (1): localhost:61456
+10/24/2025 04:16:58 PM: DEBUG: http://localhost:61456 "POST /session HTTP/1.1" 200 0
+10/24/2025 04:16:58 PM: DEBUG: Remote response: status=200 | data={"value":{"capabilities":{"acceptInsecureCerts":false,"browserName":"chrome","browserVersion":"141.0.7390.67","chrome":{"chromedriverVersion":"141.0.7390.65 (b2ec783d2b51a396804a4e3e33f6586be09a4e2d-refs/branch-heads/7390@{#2172})","userDataDir":"C:\\Users\\Asus\\AppData\\Local\\Temp\\scoped_dir17544_421931190"},"fedcm:accounts":true,"goog:chromeOptions":{"debuggerAddress":"localhost:51373"},"networkConnectionEnabled":false,"pageLoadStrategy":"normal","platformName":"windows","proxy":{},"setWindowRect":true,"strictFileInteractability":false,"timeouts":{"implicit":0,"pageLoad":300000,"script":30000},"unhandledPromptBehavior":"dismiss and notify","webauthn:extension:credBlob":true,"webauthn:extension:largeBlob":true,"webauthn:extension:minPinLength":true,"webauthn:extension:prf":true,"webauthn:virtualAuthenticators":true},"sessionId":"523cd3c5ffe0bf7e84296b5c6911f102"}} | headers=HTTPHeaderDict({'Content-Length': '880', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/24/2025 04:16:58 PM: DEBUG: Finished Request
+10/24/2025 04:16:58 PM: DEBUG: POST http://localhost:61456/session/523cd3c5ffe0bf7e84296b5c6911f102/url {'url': 'https://tutorialsninja.com/demo/'}
+10/24/2025 04:17:08 PM: DEBUG: http://localhost:61456 "POST /session/523cd3c5ffe0bf7e84296b5c6911f102/url HTTP/1.1" 200 0
+10/24/2025 04:17:08 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/24/2025 04:17:08 PM: DEBUG: Finished Request
+10/24/2025 04:17:08 PM: DEBUG: POST http://localhost:61456/session/523cd3c5ffe0bf7e84296b5c6911f102/window/maximize {}
+10/24/2025 04:17:08 PM: DEBUG: http://localhost:61456 "POST /session/523cd3c5ffe0bf7e84296b5c6911f102/window/maximize HTTP/1.1" 200 0
+10/24/2025 04:17:08 PM: DEBUG: Remote response: status=200 | data={"value":{"height":928,"width":1552,"x":-8,"y":-8}} | headers=HTTPHeaderDict({'Content-Length': '51', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/24/2025 04:17:08 PM: DEBUG: Finished Request
+10/24/2025 04:17:08 PM: DEBUG: POST http://localhost:61456/session/523cd3c5ffe0bf7e84296b5c6911f102/timeouts {'implicit': 10000}
+10/24/2025 04:17:08 PM: DEBUG: http://localhost:61456 "POST /session/523cd3c5ffe0bf7e84296b5c6911f102/timeouts HTTP/1.1" 200 0
+10/24/2025 04:17:08 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/24/2025 04:17:08 PM: DEBUG: Finished Request
+10/24/2025 04:17:08 PM: DEBUG: POST http://localhost:61456/session/523cd3c5ffe0bf7e84296b5c6911f102/element {'using': 'xpath', 'value': "//span[text() ='My Account']"}
+10/24/2025 04:17:09 PM: DEBUG: http://localhost:61456 "POST /session/523cd3c5ffe0bf7e84296b5c6911f102/element HTTP/1.1" 200 0
+10/24/2025 04:17:09 PM: DEBUG: Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.DF23F9594C043F2215FE4064843F94EF.d.42833C5C89A630C19E66E013595757B1.e.93"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/24/2025 04:17:09 PM: DEBUG: Finished Request
+10/24/2025 04:17:09 PM: DEBUG: POST http://localhost:61456/session/523cd3c5ffe0bf7e84296b5c6911f102/element/f.DF23F9594C043F2215FE4064843F94EF.d.42833C5C89A630C19E66E013595757B1.e.93/click {}
+10/24/2025 04:17:09 PM: DEBUG: http://localhost:61456 "POST /session/523cd3c5ffe0bf7e84296b5c6911f102/element/f.DF23F9594C043F2215FE4064843F94EF.d.42833C5C89A630C19E66E013595757B1.e.93/click HTTP/1.1" 200 0
+10/24/2025 04:17:09 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/24/2025 04:17:09 PM: DEBUG: Finished Request
+10/24/2025 04:17:09 PM: DEBUG: POST http://localhost:61456/session/523cd3c5ffe0bf7e84296b5c6911f102/element {'using': 'xpath', 'value': "//a[normalize-space()='Login']"}
+10/24/2025 04:17:09 PM: DEBUG: http://localhost:61456 "POST /session/523cd3c5ffe0bf7e84296b5c6911f102/element HTTP/1.1" 200 0
+10/24/2025 04:17:09 PM: DEBUG: Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.DF23F9594C043F2215FE4064843F94EF.d.42833C5C89A630C19E66E013595757B1.e.94"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/24/2025 04:17:09 PM: DEBUG: Finished Request
+10/24/2025 04:17:09 PM: DEBUG: POST http://localhost:61456/session/523cd3c5ffe0bf7e84296b5c6911f102/element/f.DF23F9594C043F2215FE4064843F94EF.d.42833C5C89A630C19E66E013595757B1.e.94/click {}
+10/24/2025 04:17:10 PM: DEBUG: http://localhost:61456 "POST /session/523cd3c5ffe0bf7e84296b5c6911f102/element/f.DF23F9594C043F2215FE4064843F94EF.d.42833C5C89A630C19E66E013595757B1.e.94/click HTTP/1.1" 200 0
+10/24/2025 04:17:10 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/24/2025 04:17:10 PM: DEBUG: Finished Request
+10/24/2025 04:17:10 PM: DEBUG: POST http://localhost:61456/session/523cd3c5ffe0bf7e84296b5c6911f102/element {'using': 'xpath', 'value': "//input[@id='input-email']"}
+10/24/2025 04:17:10 PM: DEBUG: http://localhost:61456 "POST /session/523cd3c5ffe0bf7e84296b5c6911f102/element HTTP/1.1" 200 0
+10/24/2025 04:17:10 PM: DEBUG: Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.DF23F9594C043F2215FE4064843F94EF.d.CB5E9ED77AD604757C2F9D2D338DD76A.e.97"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/24/2025 04:17:10 PM: DEBUG: Finished Request
+10/24/2025 04:17:10 PM: DEBUG: POST http://localhost:61456/session/523cd3c5ffe0bf7e84296b5c6911f102/element/f.DF23F9594C043F2215FE4064843F94EF.d.CB5E9ED77AD604757C2F9D2D338DD76A.e.97/clear {}
+10/24/2025 04:17:10 PM: DEBUG: http://localhost:61456 "POST /session/523cd3c5ffe0bf7e84296b5c6911f102/element/f.DF23F9594C043F2215FE4064843F94EF.d.CB5E9ED77AD604757C2F9D2D338DD76A.e.97/clear HTTP/1.1" 200 0
+10/24/2025 04:17:10 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/24/2025 04:17:10 PM: DEBUG: Finished Request
+10/24/2025 04:17:10 PM: DEBUG: POST http://localhost:61456/session/523cd3c5ffe0bf7e84296b5c6911f102/element/f.DF23F9594C043F2215FE4064843F94EF.d.CB5E9ED77AD604757C2F9D2D338DD76A.e.97/value {'text': 'satish@gmail.com', 'value': ['s', 'a', 't', 'i', 's', 'h', '@', 'g', 'm', 'a', 'i', 'l', '.', 'c', 'o', 'm']}
+10/24/2025 04:17:10 PM: DEBUG: http://localhost:61456 "POST /session/523cd3c5ffe0bf7e84296b5c6911f102/element/f.DF23F9594C043F2215FE4064843F94EF.d.CB5E9ED77AD604757C2F9D2D338DD76A.e.97/value HTTP/1.1" 200 0
+10/24/2025 04:17:10 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/24/2025 04:17:10 PM: DEBUG: Finished Request
+10/24/2025 04:17:10 PM: DEBUG: POST http://localhost:61456/session/523cd3c5ffe0bf7e84296b5c6911f102/element {'using': 'xpath', 'value': "//input[@id='input-password']"}
+10/24/2025 04:17:10 PM: DEBUG: http://localhost:61456 "POST /session/523cd3c5ffe0bf7e84296b5c6911f102/element HTTP/1.1" 200 0
+10/24/2025 04:17:10 PM: DEBUG: Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.DF23F9594C043F2215FE4064843F94EF.d.CB5E9ED77AD604757C2F9D2D338DD76A.e.98"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/24/2025 04:17:10 PM: DEBUG: Finished Request
+10/24/2025 04:17:10 PM: DEBUG: POST http://localhost:61456/session/523cd3c5ffe0bf7e84296b5c6911f102/element/f.DF23F9594C043F2215FE4064843F94EF.d.CB5E9ED77AD604757C2F9D2D338DD76A.e.98/clear {}
+10/24/2025 04:17:10 PM: DEBUG: http://localhost:61456 "POST /session/523cd3c5ffe0bf7e84296b5c6911f102/element/f.DF23F9594C043F2215FE4064843F94EF.d.CB5E9ED77AD604757C2F9D2D338DD76A.e.98/clear HTTP/1.1" 200 0
+10/24/2025 04:17:10 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/24/2025 04:17:10 PM: DEBUG: Finished Request
+10/24/2025 04:17:10 PM: DEBUG: POST http://localhost:61456/session/523cd3c5ffe0bf7e84296b5c6911f102/element/f.DF23F9594C043F2215FE4064843F94EF.d.CB5E9ED77AD604757C2F9D2D338DD76A.e.98/value {'text': '12345', 'value': ['1', '2', '3', '4', '5']}
+10/24/2025 04:17:10 PM: DEBUG: http://localhost:61456 "POST /session/523cd3c5ffe0bf7e84296b5c6911f102/element/f.DF23F9594C043F2215FE4064843F94EF.d.CB5E9ED77AD604757C2F9D2D338DD76A.e.98/value HTTP/1.1" 200 0
+10/24/2025 04:17:10 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/24/2025 04:17:10 PM: DEBUG: Finished Request
+10/24/2025 04:19:32 PM: DEBUG: Skipping Selenium Manager; path to chrome driver specified in Service class: C:\driver\chromedriver-win64\chromedriver.exe
+10/24/2025 04:19:32 PM: DEBUG: Started executable: `C:\driver\chromedriver-win64\chromedriver.exe` in a child process with pid: 27140 using 0 to output -3
+10/24/2025 04:19:32 PM: DEBUG: POST http://localhost:50295/session {'capabilities': {'firstMatch': [{}], 'alwaysMatch': {'browserName': 'chrome', 'pageLoadStrategy': <PageLoadStrategy.normal: 'normal'>, 'goog:chromeOptions': {'extensions': [], 'args': []}}}}
+10/24/2025 04:19:32 PM: DEBUG: Starting new HTTP connection (1): localhost:50295
+10/24/2025 04:19:33 PM: DEBUG: http://localhost:50295 "POST /session HTTP/1.1" 200 0
+10/24/2025 04:19:33 PM: DEBUG: Remote response: status=200 | data={"value":{"capabilities":{"acceptInsecureCerts":false,"browserName":"chrome","browserVersion":"141.0.7390.67","chrome":{"chromedriverVersion":"141.0.7390.65 (b2ec783d2b51a396804a4e3e33f6586be09a4e2d-refs/branch-heads/7390@{#2172})","userDataDir":"C:\\Users\\Asus\\AppData\\Local\\Temp\\scoped_dir27140_2010726723"},"fedcm:accounts":true,"goog:chromeOptions":{"debuggerAddress":"localhost:50298"},"networkConnectionEnabled":false,"pageLoadStrategy":"normal","platformName":"windows","proxy":{},"setWindowRect":true,"strictFileInteractability":false,"timeouts":{"implicit":0,"pageLoad":300000,"script":30000},"unhandledPromptBehavior":"dismiss and notify","webauthn:extension:credBlob":true,"webauthn:extension:largeBlob":true,"webauthn:extension:minPinLength":true,"webauthn:extension:prf":true,"webauthn:virtualAuthenticators":true},"sessionId":"1a472ea4db63a86e75aa25291181d463"}} | headers=HTTPHeaderDict({'Content-Length': '881', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/24/2025 04:19:33 PM: DEBUG: Finished Request
+10/24/2025 04:19:33 PM: DEBUG: POST http://localhost:50295/session/1a472ea4db63a86e75aa25291181d463/url {'url': 'https://tutorialsninja.com/demo/'}
+10/24/2025 04:19:36 PM: DEBUG: http://localhost:50295 "POST /session/1a472ea4db63a86e75aa25291181d463/url HTTP/1.1" 200 0
+10/24/2025 04:19:36 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/24/2025 04:19:36 PM: DEBUG: Finished Request
+10/24/2025 04:19:36 PM: DEBUG: POST http://localhost:50295/session/1a472ea4db63a86e75aa25291181d463/window/maximize {}
+10/24/2025 04:19:36 PM: DEBUG: http://localhost:50295 "POST /session/1a472ea4db63a86e75aa25291181d463/window/maximize HTTP/1.1" 200 0
+10/24/2025 04:19:36 PM: DEBUG: Remote response: status=200 | data={"value":{"height":928,"width":1552,"x":-8,"y":-8}} | headers=HTTPHeaderDict({'Content-Length': '51', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/24/2025 04:19:36 PM: DEBUG: Finished Request
+10/24/2025 04:19:36 PM: DEBUG: POST http://localhost:50295/session/1a472ea4db63a86e75aa25291181d463/timeouts {'implicit': 10000}
+10/24/2025 04:19:36 PM: DEBUG: http://localhost:50295 "POST /session/1a472ea4db63a86e75aa25291181d463/timeouts HTTP/1.1" 200 0
+10/24/2025 04:19:36 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/24/2025 04:19:36 PM: DEBUG: Finished Request
+10/24/2025 04:19:36 PM: DEBUG: POST http://localhost:50295/session/1a472ea4db63a86e75aa25291181d463/element {'using': 'xpath', 'value': "//span[text() ='My Account']"}
+10/24/2025 04:19:36 PM: DEBUG: http://localhost:50295 "POST /session/1a472ea4db63a86e75aa25291181d463/element HTTP/1.1" 200 0
+10/24/2025 04:19:36 PM: DEBUG: Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.0E0B67C695C2238C6828BF203772D71A.d.261D86D8F91DC1B7370FE73F877EF64F.e.47"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/24/2025 04:19:36 PM: DEBUG: Finished Request
+10/24/2025 04:19:36 PM: DEBUG: POST http://localhost:50295/session/1a472ea4db63a86e75aa25291181d463/element/f.0E0B67C695C2238C6828BF203772D71A.d.261D86D8F91DC1B7370FE73F877EF64F.e.47/click {}
+10/24/2025 04:19:37 PM: DEBUG: http://localhost:50295 "POST /session/1a472ea4db63a86e75aa25291181d463/element/f.0E0B67C695C2238C6828BF203772D71A.d.261D86D8F91DC1B7370FE73F877EF64F.e.47/click HTTP/1.1" 200 0
+10/24/2025 04:19:37 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/24/2025 04:19:37 PM: DEBUG: Finished Request
+10/24/2025 04:19:37 PM: DEBUG: POST http://localhost:50295/session/1a472ea4db63a86e75aa25291181d463/element {'using': 'xpath', 'value': "//a[normalize-space()='Login']"}
+10/24/2025 04:19:37 PM: DEBUG: http://localhost:50295 "POST /session/1a472ea4db63a86e75aa25291181d463/element HTTP/1.1" 200 0
+10/24/2025 04:19:37 PM: DEBUG: Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.0E0B67C695C2238C6828BF203772D71A.d.261D86D8F91DC1B7370FE73F877EF64F.e.85"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/24/2025 04:19:37 PM: DEBUG: Finished Request
+10/24/2025 04:19:37 PM: DEBUG: POST http://localhost:50295/session/1a472ea4db63a86e75aa25291181d463/element/f.0E0B67C695C2238C6828BF203772D71A.d.261D86D8F91DC1B7370FE73F877EF64F.e.85/click {}
+10/24/2025 04:19:37 PM: DEBUG: http://localhost:50295 "POST /session/1a472ea4db63a86e75aa25291181d463/element/f.0E0B67C695C2238C6828BF203772D71A.d.261D86D8F91DC1B7370FE73F877EF64F.e.85/click HTTP/1.1" 200 0
+10/24/2025 04:19:37 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/24/2025 04:19:37 PM: DEBUG: Finished Request
+10/24/2025 04:19:37 PM: DEBUG: POST http://localhost:50295/session/1a472ea4db63a86e75aa25291181d463/element {'using': 'xpath', 'value': "//input[@id='input-email']"}
+10/24/2025 04:19:37 PM: DEBUG: http://localhost:50295 "POST /session/1a472ea4db63a86e75aa25291181d463/element HTTP/1.1" 200 0
+10/24/2025 04:19:37 PM: DEBUG: Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.0E0B67C695C2238C6828BF203772D71A.d.112A772655F96AC32366AEE46C96CA89.e.89"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/24/2025 04:19:37 PM: DEBUG: Finished Request
+10/24/2025 04:19:37 PM: DEBUG: POST http://localhost:50295/session/1a472ea4db63a86e75aa25291181d463/element/f.0E0B67C695C2238C6828BF203772D71A.d.112A772655F96AC32366AEE46C96CA89.e.89/clear {}
+10/24/2025 04:19:37 PM: DEBUG: http://localhost:50295 "POST /session/1a472ea4db63a86e75aa25291181d463/element/f.0E0B67C695C2238C6828BF203772D71A.d.112A772655F96AC32366AEE46C96CA89.e.89/clear HTTP/1.1" 200 0
+10/24/2025 04:19:37 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/24/2025 04:19:37 PM: DEBUG: Finished Request
+10/24/2025 04:19:37 PM: DEBUG: POST http://localhost:50295/session/1a472ea4db63a86e75aa25291181d463/element/f.0E0B67C695C2238C6828BF203772D71A.d.112A772655F96AC32366AEE46C96CA89.e.89/value {'text': 'satish@gmail.com', 'value': ['s', 'a', 't', 'i', 's', 'h', '@', 'g', 'm', 'a', 'i', 'l', '.', 'c', 'o', 'm']}
+10/24/2025 04:19:37 PM: DEBUG: http://localhost:50295 "POST /session/1a472ea4db63a86e75aa25291181d463/element/f.0E0B67C695C2238C6828BF203772D71A.d.112A772655F96AC32366AEE46C96CA89.e.89/value HTTP/1.1" 200 0
+10/24/2025 04:19:37 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/24/2025 04:19:37 PM: DEBUG: Finished Request
+10/24/2025 04:19:37 PM: DEBUG: POST http://localhost:50295/session/1a472ea4db63a86e75aa25291181d463/element {'using': 'xpath', 'value': "//input[@id='input-password']"}
+10/24/2025 04:19:37 PM: DEBUG: http://localhost:50295 "POST /session/1a472ea4db63a86e75aa25291181d463/element HTTP/1.1" 200 0
+10/24/2025 04:19:37 PM: DEBUG: Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.0E0B67C695C2238C6828BF203772D71A.d.112A772655F96AC32366AEE46C96CA89.e.90"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/24/2025 04:19:37 PM: DEBUG: Finished Request
+10/24/2025 04:19:37 PM: DEBUG: POST http://localhost:50295/session/1a472ea4db63a86e75aa25291181d463/element/f.0E0B67C695C2238C6828BF203772D71A.d.112A772655F96AC32366AEE46C96CA89.e.90/clear {}
+10/24/2025 04:19:37 PM: DEBUG: http://localhost:50295 "POST /session/1a472ea4db63a86e75aa25291181d463/element/f.0E0B67C695C2238C6828BF203772D71A.d.112A772655F96AC32366AEE46C96CA89.e.90/clear HTTP/1.1" 200 0
+10/24/2025 04:19:37 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/24/2025 04:19:37 PM: DEBUG: Finished Request
+10/24/2025 04:19:37 PM: DEBUG: POST http://localhost:50295/session/1a472ea4db63a86e75aa25291181d463/element/f.0E0B67C695C2238C6828BF203772D71A.d.112A772655F96AC32366AEE46C96CA89.e.90/value {'text': '12345', 'value': ['1', '2', '3', '4', '5']}
+10/24/2025 04:19:37 PM: DEBUG: http://localhost:50295 "POST /session/1a472ea4db63a86e75aa25291181d463/element/f.0E0B67C695C2238C6828BF203772D71A.d.112A772655F96AC32366AEE46C96CA89.e.90/value HTTP/1.1" 200 0
+10/24/2025 04:19:37 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/24/2025 04:19:37 PM: DEBUG: Finished Request
+10/24/2025 04:19:37 PM: DEBUG: POST http://localhost:50295/session/1a472ea4db63a86e75aa25291181d463/element {'using': 'xpath', 'value': "//input[@value='Login']"}
+10/24/2025 04:19:37 PM: DEBUG: http://localhost:50295 "POST /session/1a472ea4db63a86e75aa25291181d463/element HTTP/1.1" 200 0
+10/24/2025 04:19:37 PM: DEBUG: Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.0E0B67C695C2238C6828BF203772D71A.d.112A772655F96AC32366AEE46C96CA89.e.98"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/24/2025 04:19:37 PM: DEBUG: Finished Request
+10/24/2025 04:19:37 PM: DEBUG: POST http://localhost:50295/session/1a472ea4db63a86e75aa25291181d463/element/f.0E0B67C695C2238C6828BF203772D71A.d.112A772655F96AC32366AEE46C96CA89.e.98/click {}
+10/24/2025 04:19:38 PM: DEBUG: http://localhost:50295 "POST /session/1a472ea4db63a86e75aa25291181d463/element/f.0E0B67C695C2238C6828BF203772D71A.d.112A772655F96AC32366AEE46C96CA89.e.98/click HTTP/1.1" 200 0
+10/24/2025 04:19:38 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+10/24/2025 04:19:38 PM: DEBUG: Finished Request
